@@ -1,0 +1,20 @@
+{"id":"held-01","text":"Topo shows the hillside behind the lot rising at 25 degrees.","label":"High","category":"unit-degrees"}
+{"id":"held-02","text":"The access drive climbs at 3 degrees and the site is otherwise level.","label":"Low","category":"unit-degrees"}
+{"id":"held-03","text":"Fill slopes are specified at 1.5H:1V along the north property line.","label":"High","category":"unit-ratio"}
+{"id":"held-04","text":"The swale side slopes are a gentle 6H:1V on a level parcel.","label":"Low","category":"unit-ratio"}
+{"id":"held-05","text":"The grade rises 1 in 4 behind the retaining area.","label":"High","category":"unit-ratio"}
+{"id":"held-06","text":"A 3 metre deep excavation for the tank has no shoring installed.","label":"High","category":"unit-metric"}
+{"id":"held-07","text":"Crews are working in a 1.8 m trench without a trench box.","label":"High","category":"unit-metric"}
+{"id":"held-08","text":"The survey lists a grade of nineteen percent at the rear setback.","label":"High","category":"number-words"}
+{"id":"held-09","text":"The bank above the creek is sloughing into the water after each storm.","label":"High","category":"paraphrase"}
+{"id":"held-10","text":"Groundwater seeps into the open ten-foot trench, which has no protective system.","label":"High","category":"compound"}
+{"id":"held-11","text":"The parking lot has a 1 percent cross slope and no drainage features.","label":"Low","category":"low-grade"}
+{"id":"held-12","text":"The plan includes a 30 percent tree-canopy retention target on the flat lot.","label":"Low","category":"distractor"}
+{"id":"held-13","text":"The ramp at the side door is 1:8 with no landing.","label":"High","category":"accessibility-ramp"}
+{"id":"held-14","text":"Silt fence and inlet protection are required before soil disturbance begins.","label":"Medium","category":"stormwater"}
+{"id":"held-15","text":"The building footprint lies within the 100-year floodplain.","label":"Medium","category":"floodplain"}
+{"id":"held-16","text":"A drainage ditch runs along the rear property line next to the laydown yard.","label":"Medium","category":"drainage"}
+{"id":"held-17","text":"Grades across the lot stay under 5 percent and the soil is firm.","label":"Low","category":"low-grade"}
+{"id":"held-18","text":"The slope was steep before regrading but is now 4 percent.","label":"Low","category":"temporal"}
+{"id":"held-19","text":"The embankment beside the road is marked at a 40 percent incline.","label":"High","category":"numeric-slope"}
+{"id":"held-20","text":"The 1.2 m deep footing trench has stable sides and a ladder at each end.","label":"Low","category":"unit-metric"}
