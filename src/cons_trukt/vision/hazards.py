@@ -2,9 +2,27 @@
 
 from __future__ import annotations
 
+import math
 import re
 
 from cons_trukt.schemas import HazardReport
+
+_NUMBER_WORDS = {
+    "ONE": 1, "TWO": 2, "THREE": 3, "FOUR": 4, "FIVE": 5, "SIX": 6, "SEVEN": 7,
+    "EIGHT": 8, "NINE": 9, "TEN": 10, "ELEVEN": 11, "TWELVE": 12, "THIRTEEN": 13,
+    "FOURTEEN": 14, "FIFTEEN": 15, "SIXTEEN": 16, "SEVENTEEN": 17, "EIGHTEEN": 18,
+    "NINETEEN": 19, "TWENTY": 20, "THIRTY": 30, "FORTY": 40, "FIFTY": 50,
+}
+_WORD_NUMBER = (
+    r"(?:TWENTY|THIRTY|FORTY|FIFTY)(?:[-\s](?:ONE|TWO|THREE|FOUR|FIVE|SIX|SEVEN|EIGHT|NINE))?"
+    r"|ELEVEN|TWELVE|THIRTEEN|FOURTEEN|FIFTEEN|SIXTEEN|SEVENTEEN|EIGHTEEN|NINETEEN"
+    r"|ONE|TWO|THREE|FOUR|FIVE|SIX|SEVEN|EIGHT|NINE|TEN"
+)
+_FEET_PER_METRE = 3.28084
+
+
+def _word_value(text: str) -> float:
+    return float(sum(_NUMBER_WORDS[part] for part in re.split(r"[-\s]+", text.strip())))
 
 
 class HazardAnalyzer:
@@ -18,7 +36,9 @@ class HazardAnalyzer:
         r"\bretaining\s+wall\s+(?:is\s+)?required\b",
         r"\bgrade\s+is\s+steep\b",
     )
-    slope_context_terms = ("SLOPE", "GRADE", "INCLINE", "CONTOUR", "TOPOGRAPH", "EMBANKMENT")
+    slope_context_terms = (
+        "SLOPE", "GRADE", "INCLINE", "CONTOUR", "TOPOGRAPH", "EMBANKMENT", "HILLSIDE", "BANK",
+    )
     buffer_terms = (
         "STREAM",
         "SURFACE WATER",
@@ -111,7 +131,8 @@ class HazardAnalyzer:
         if not any(term in normalized_text for term in self.excavation_terms):
             return "Low", []
 
-        depths = [
+        depths = self._depths_feet(normalized_text)
+        depths += [
             float(match.group(1))
             for match in re.finditer(
                 r"\b(\d+(?:\.\d+)?)\s*(?:FEET|FOOT|FT)\b",
@@ -203,15 +224,92 @@ class HazardAnalyzer:
             flags.append("ACCESSIBILITY: Required ramp landing is not documented.")
         return ("High" if flags else "Low"), flags
 
-    def _slope_percentages(self, normalized_text: str) -> list[float]:
+    @staticmethod
+    def _depths_feet(normalized_text: str) -> list[float]:
+        """Metric depths converted to feet (2 m -> 6.6 ft)."""
+        return [
+            float(match.group(1)) * _FEET_PER_METRE
+            for match in re.finditer(
+                r"\b(\d+(?:\.\d+)?)\s*(?:M|METRES?|METERS?)\b", normalized_text
+            )
+        ]
+
+    def _slope_percentages(
+        self, normalized_text: str, include_negated: bool = False
+    ) -> list[float]:
+        """Slope measurements as percent grade.
+
+        Reads percent (digits or words), degrees, H:V ratios and "1 in N". Percent,
+        degree and 1-in-N readings need a slope word nearby; H:V is always a slope.
+        """
+        candidates: list[tuple[int, int, float, bool]] = []  # start, end, percent, needs ctx
+        for match in re.finditer(r"\b(\d{1,3}(?:\.\d+)?)\s*(?:%|PERCENT\b)", normalized_text):
+            candidates.append((match.start(), match.end(), float(match.group(1)), True))
+        for match in re.finditer(rf"\b({_WORD_NUMBER})\s+PERCENT\b", normalized_text):
+            candidates.append((match.start(), match.end(), _word_value(match.group(1)), True))
+        for match in re.finditer(r"\b(\d{1,2}(?:\.\d+)?)\s*(?:°|DEGREES?\b)", normalized_text):
+            degrees = float(match.group(1))
+            if degrees < 90:
+                percent = round(math.tan(math.radians(degrees)) * 100, 1)
+                candidates.append((match.start(), match.end(), percent, True))
+        for match in re.finditer(
+            r"\b(\d+(?:\.\d+)?)\s*H\s*:\s*(\d+(?:\.\d+)?)\s*V\b", normalized_text
+        ):
+            horizontal, vertical = float(match.group(1)), float(match.group(2))
+            if horizontal > 0:
+                candidates.append(
+                    (match.start(), match.end(), round(vertical / horizontal * 100, 1), False)
+                )
+        for match in re.finditer(r"\b1\s+IN\s+(\d+(?:\.\d+)?)\b", normalized_text):
+            run = float(match.group(1))
+            if run > 0:
+                candidates.append((match.start(), match.end(), round(100 / run, 1), True))
+
         values: list[float] = []
-        pattern = r"\b(\d{1,2}(?:\.\d+)?)\s*(?:%|PERCENT\b)"
-        for match in re.finditer(pattern, normalized_text):
-            window = normalized_text[max(0, match.start() - 28) : match.end() + 28]
-            has_slope_context = any(term in window for term in self.slope_context_terms)
-            if has_slope_context and not self.negation_pattern.search(window):
-                values.append(float(match.group(1)))
+        for start, end, percent, needs_context in candidates:
+            window = normalized_text[max(0, start - 28) : end + 28]
+            if needs_context and not any(term in window for term in self.slope_context_terms):
+                continue
+            if include_negated or not self.negation_pattern.search(window):
+                values.append(percent)
         return values
+
+    def has_unparsed_measurement(self, text_data: str) -> bool:
+        """True when a number sits next to a slope or excavation word but no rule read it.
+
+        The lexical classifier cannot read numbers, so its answer on such text
+        should not be accepted.
+        """
+        normalized = " ".join(text_data.upper().split())
+        number = rf"(?:\b\d+(?:\.\d+)?\b|\b(?:{_WORD_NUMBER})\b)"
+
+        def number_near(terms: tuple[str, ...]) -> bool:
+            for term in terms:
+                for match in re.finditer(term, normalized):
+                    window = normalized[max(0, match.start() - 30) : match.end() + 30]
+                    if re.search(number, window):
+                        return True
+            return False
+
+        if number_near(self.slope_context_terms) and not self._slope_percentages(
+            normalized, include_negated=True
+        ):
+            return True
+        if number_near(self.excavation_terms):
+            words = rf"\b(?:{_WORD_NUMBER})[-\s](?:FEET|FOOT)\b"
+            has_depth = bool(
+                self._depths_feet(normalized)
+                or re.search(r"\b\d+(?:\.\d+)?\s*(?:FEET|FOOT|FT)\b", normalized)
+                or re.search(words, normalized)
+            )
+            return not has_depth
+        return False
+
+    def measured_low_grade(self, text_data: str) -> bool:
+        """True when every un-negated slope reading is below the 15% threshold."""
+        normalized = " ".join(text_data.upper().split())
+        values = self._slope_percentages(normalized)
+        return bool(values) and max(values) < 15.0
 
     @staticmethod
     def _is_out_of_scope(normalized_text: str) -> bool:

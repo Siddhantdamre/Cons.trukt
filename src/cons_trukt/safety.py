@@ -78,6 +78,37 @@ class SafeHazardPredictor:
                 detected_intent=intent.intent,
             )
 
+        if self.rules.measured_low_grade(text):
+            if learned.label == "High":
+                return self._escalate(
+                    "A measured grade is below 15% but the classifier reads the text as high "
+                    "risk; the two disagree.",
+                    learned.probabilities,
+                    learned.known_token_ratio,
+                    intent_gate_applied=True,
+                    detected_intent=intent.intent,
+                )
+            return HazardDecision(
+                label="Low",
+                disposition="accept",
+                confidence=round(max(0.9, learned.probabilities["Low"]), 6),
+                reasons=("Measured grade is below the 15% screening threshold.",),
+                probabilities=learned.probabilities,
+                known_token_ratio=learned.known_token_ratio,
+                intent_gate_applied=True,
+                detected_intent=intent.intent,
+            )
+
+        if self.rules.has_unparsed_measurement(text):
+            return self._escalate(
+                "The text contains a slope or depth measurement the rules could not read; "
+                "the lexical classifier cannot read numbers.",
+                learned.probabilities,
+                learned.known_token_ratio,
+                intent_gate_applied=True,
+                detected_intent=intent.intent,
+            )
+
         if learned.known_token_ratio < self.minimum_known_token_ratio:
             return self._escalate(
                 "Input is outside the trained construction-hazard vocabulary.",
