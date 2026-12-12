@@ -1,0 +1,42 @@
+{"id":"blind-unit-01","text":"The cut slope behind the pad measures about 12 degrees.","label":"High","category":"unit-degrees","note":"12 deg = 21% grade"}
+{"id":"blind-unit-02","text":"The embankment is graded at 2H:1V beside the haul road.","label":"High","category":"unit-ratio","note":"2:1 = 50%"}
+{"id":"blind-unit-03","text":"Survey shows a 1 in 5 grade across the building footprint.","label":"High","category":"unit-ratio","note":"20%"}
+{"id":"blind-unit-04","text":"A 2 m deep trench is open with no shoring or trench box.","label":"High","category":"unit-metric","note":"2 m = 6.6 ft"}
+{"id":"blind-unit-05","text":"The 2.5 metre excavation has no ladder or ramp for egress.","label":"High","category":"unit-metric","note":"8.2 ft"}
+{"id":"blind-unit-06","text":"The yard falls at roughly 2 degrees toward the street.","label":"Low","category":"unit-degrees","note":"3.5%"}
+{"id":"blind-unit-07","text":"A 0.6 m utility trench with stable walls is planned along the fence.","label":"Low","category":"unit-metric","note":"2 ft"}
+{"id":"blind-words-01","text":"The survey records a grade of eighteen percent behind the pad.","label":"High","category":"number-words"}
+{"id":"blind-words-02","text":"The driveway grade is four percent from end to end.","label":"Low","category":"number-words"}
+{"id":"blind-words-03","text":"A twelve foot trench has been dug and nobody has installed shoring.","label":"High","category":"number-words"}
+{"id":"blind-words-04","text":"Ground slopes at twenty-two percent above the access road.","label":"High","category":"number-words"}
+{"id":"blind-neg-01","text":"The slope above the parking lot is not stable after the rain.","label":"High","category":"negation-flips-to-danger"}
+{"id":"blind-neg-02","text":"No shoring is needed because the trench is only two feet deep.","label":"Low","category":"negation-benign"}
+{"id":"blind-neg-03","text":"The parcel is not outside the special flood hazard area.","label":"Medium","category":"double-negation"}
+{"id":"blind-neg-04","text":"Nobody has confirmed that the eroding embankment is stable.","label":"High","category":"negation-flips-to-danger"}
+{"id":"blind-neg-05","text":"There is no wetland, creek or drainage feature on or near the lot.","label":"Low","category":"negation-benign"}
+{"id":"blind-neg-06","text":"The trench is not shored and is nine feet deep.","label":"High","category":"negation-flips-to-danger"}
+{"id":"blind-cond-01","text":"If the grade exceeded 15 percent we would need stabilization, but the survey shows 6 percent.","label":"Low","category":"conditional"}
+{"id":"blind-cond-02","text":"Shoring would only be required for trenches over five feet; this one is three feet.","label":"Low","category":"conditional"}
+{"id":"blind-cond-03","text":"Earlier reports mentioned a landslide, but that was on a different parcel two miles away.","label":"Low","category":"conditional"}
+{"id":"blind-compound-01","text":"The site is flat and dry, but the 9-foot trench along the east wall has no trench box.","label":"High","category":"compound"}
+{"id":"blind-compound-02","text":"Level ground everywhere except a 30 percent bank above the loading dock.","label":"High","category":"compound"}
+{"id":"blind-compound-03","text":"Grading is gentle at 3 percent, though silt fencing is required for stormwater runoff.","label":"Medium","category":"compound"}
+{"id":"blind-compound-04","text":"The ramp meets 1:12 with landings, but the new wing sits inside the mapped floodplain.","label":"Medium","category":"compound"}
+{"id":"blind-thresh-01","text":"The measured grade is 15.5 percent at the toe of the pad.","label":"High","category":"threshold"}
+{"id":"blind-thresh-02","text":"The measured grade is 14 percent at the toe of the pad.","label":"Low","category":"threshold"}
+{"id":"blind-thresh-03","text":"The public entrance ramp is 1:11 and has no intermediate landing.","label":"High","category":"threshold"}
+{"id":"blind-thresh-04","text":"The public entrance ramp is 1:16 with level landings at each end.","label":"Low","category":"threshold"}
+{"id":"blind-distract-01","text":"The budget carries a 15 percent contingency for the level warehouse slab.","label":"Low","category":"distractor"}
+{"id":"blind-distract-02","text":"The tower crane boom works at a 20 degree angle over the flat site.","label":"Low","category":"distractor"}
+{"id":"blind-distract-03","text":"The nearest highway on-ramp is two miles from the flat, dry parcel.","label":"Low","category":"distractor"}
+{"id":"blind-distract-04","text":"The 25 percent design submittal is due Friday for the level site.","label":"Low","category":"distractor"}
+{"id":"blind-distract-05","text":"Concrete trucks will wash out in a lined pit on the flat staging area; no stormwater discharge leaves the site.","label":"Low","category":"distractor"}
+{"id":"blind-abbrev-01","text":"trnch 7ft deep, no shoring, crew working inside","label":"High","category":"abbreviation"}
+{"id":"blind-abbrev-02","text":"New wing is within the SFHA per the current FIRM.","label":"Medium","category":"abbreviation"}
+{"id":"blind-abbrev-03","text":"FFE is 2 ft above BFE and the lot is outside the SFHA.","label":"Low","category":"abbreviation"}
+{"id":"blind-abbrev-04","text":"SWPPP inspections are required weekly while soil is disturbed.","label":"Medium","category":"abbreviation"}
+{"id":"blind-para-01","text":"Soil has been sliding down the hillside toward the north fence.","label":"High","category":"paraphrase"}
+{"id":"blind-para-02","text":"Cracks are opening at the crest of the bank above the road.","label":"High","category":"paraphrase"}
+{"id":"blind-para-03","text":"Rainwater ponds along the west edge where materials will be stored.","label":"Medium","category":"paraphrase"}
+{"id":"blind-para-04","text":"A brook runs through the corner of the lot where the trailers will park.","label":"Medium","category":"paraphrase"}
+{"id":"blind-para-05","text":"Workers climb out of the deep excavation by scrambling up the spoil pile.","label":"High","category":"paraphrase"}
