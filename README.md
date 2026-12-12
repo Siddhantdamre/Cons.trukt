@@ -11,6 +11,23 @@ Cons.trukt is a construction decision-support project with two connected surface
 
 The repository has been hardened from a flat-script prototype into a modular Python package. Legacy script names are still present as compatibility wrappers, but production logic now lives under `src/cons_trukt/` with typed configuration, batch ingestion, structured logging, and testable adapters.
 
+## Headline: the 1.000 scores did not survive a blind test
+
+The v2 hazard benchmark reports 1.000 accuracy on accepted cases. On 42 new cases
+written before the predictor ever saw them (other units, number words, negation,
+conditionals, abbreviations) it scored **0.640**, and 2 of 19 high-risk cases were
+confidently called Low: "a 1 in 5 grade" and "a grade of eighteen percent". The
+rules could not read those numbers, and the lexical classifier that answered instead
+cannot read numbers at all.
+
+The fix reads more slope and depth units, and adds a guard: when a measurement sits
+next to a slope or trench word and no rule read it, the classifier is not allowed to
+answer; the case escalates. On a separate 20-case held-out set written before the
+fix, unsafe High-to-Low answers went from 1 to 0, high-risk detection from 0.545 to
+0.818 and accuracy when accepted from 0.667 to 0.800 (coverage 0.750, unchanged). v2
+results are unchanged. Small, same-author sets: protocol, remaining failures and
+commands in [`docs/evaluation/hazard_v3_blind.md`](docs/evaluation/hazard_v3_blind.md).
+
 ## Recruiter Quick Look
 
 | What to check | Why it matters |
