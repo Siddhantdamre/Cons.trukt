@@ -1,7 +1,7 @@
 {"id":"held-01","text":"Topo shows the hillside behind the lot rising at 25 degrees.","label":"High","category":"unit-degrees"}
 {"id":"held-02","text":"The access drive climbs at 3 degrees and the site is otherwise level.","label":"Low","category":"unit-degrees"}
 {"id":"held-03","text":"Fill slopes are specified at 1.5H:1V along the north property line.","label":"High","category":"unit-ratio"}
-{"id":"held-04","text":"The swale side slopes are a gentle 6H:1V on a level parcel.","label":"Low","category":"unit-ratio"}
+{"id":"held-04","text":"The swale side slopes are a gentle 6H:1V on a level parcel.","label":"High","category":"unit-ratio","note":"6H:1V = 16.7% grade, at or above the 15% High threshold; originally mislabelled Low"}
 {"id":"held-05","text":"The grade rises 1 in 4 behind the retaining area.","label":"High","category":"unit-ratio"}
 {"id":"held-06","text":"A 3 metre deep excavation for the tank has no shoring installed.","label":"High","category":"unit-metric"}
 {"id":"held-07","text":"Crews are working in a 1.8 m trench without a trench box.","label":"High","category":"unit-metric"}
