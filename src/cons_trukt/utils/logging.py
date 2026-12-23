@@ -42,15 +42,15 @@ def configure_logging(level: str = "INFO", structured: bool = True) -> None:
         )
         return
 
+    def write(message: object) -> None:
+        # Loguru sinks must return None; sys.stdout.write returns an int
+        sys.stdout.write(str(message))
+
     logger.remove()
     if structured:
-        logger.add(
-            sink=lambda message: sys.stdout.write(str(message)),
-            level=level.upper(),
-            serialize=True,
-        )
+        logger.add(sink=write, level=level.upper(), serialize=True)
     else:
-        logger.add(lambda message: sys.stdout.write(str(message)), level=level.upper())
+        logger.add(write, level=level.upper())
 
 
 def get_logger(name: str) -> Any:
