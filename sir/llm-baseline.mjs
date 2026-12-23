@@ -39,7 +39,8 @@ for (const [i, r] of pick.entries()) {
   const g = r.event.slice(0, 2), a = await ask(r.text), b = predictExported(model, r.text, ["naics_" + r.naics.slice(0, 2)])[0].label;
   llm += a === g; lr += b === g; both += a === g && b === g;
   rows.push({ id: r.id, gold: g, llm: a, logreg: b });
-  if ((i + 1) % 25 === 0) console.log(`${i + 1}/${N}  llm ${(llm / (i + 1)).toFixed(3)}  logreg ${(lr / (i + 1)).toFixed(3)}  ${((Date.now() - t0) / 1000 / (i + 1)).toFixed(1)} s/report`);
+  if ((i + 1) % 10 === 0) fs.writeFileSync("docs/data/sir/llm-baseline.partial.json", JSON.stringify({ done: i + 1, llm, logreg: lr, rows }));
+  if ((i + 1) % 10 === 0) console.log(`${i + 1}/${N}  llm ${(llm / (i + 1)).toFixed(3)}  logreg ${(lr / (i + 1)).toFixed(3)}  ${((Date.now() - t0) / 1000 / (i + 1)).toFixed(1)} s/report`);
 }
 const res = { model: MODEL, n: N, groups: Object.keys(name).length, llm_accuracy: +(llm / N).toFixed(3), logreg_accuracy: +(lr / N).toFixed(3), both_right: both, seconds_per_report_llm: +((Date.now() - t0) / 1000 / N).toFixed(2), note: "logreg here is the deployed model (trained on data up to 2025-06-30); test rows are from 2025-07-01 on" };
 console.log(res);
