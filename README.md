@@ -4,12 +4,86 @@
 [![Portfolio Guide](https://img.shields.io/badge/Portfolio-context-0969DA?style=for-the-badge&logo=github)](https://github.com/Siddhantdamre/Siddhantdamre/blob/main/PORTFOLIO.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-Cons.trukt is a construction decision-support project with two connected surfaces:
+Cons.trukt is a construction decision-support project with three connected surfaces:
+
+- the [injury report coder](https://siddhantdamre.github.io/Cons.trukt/coder.html), which codes injury narratives to OIICS 3 in the browser, trained and re-checked monthly on OSHA's severe-injury reports (see below)
 
 - the [live trench pre-plan](https://siddhantdamre.github.io/Cons.trukt/), a zero-key browser tool for OSHA soil-condition downgrades, protective-system planning geometry, entry hold points, official citations, and printable field records
 - a typed Python document-intelligence pipeline for PDF extraction, OCR fallback, hazard analysis, regulatory retrieval, structured task generation, and optional PostgreSQL persistence
 
 The repository has been hardened from a flat-script prototype into a modular Python package. Legacy script names are still present as compatibility wrappers, but production logic now lives under `src/cons_trukt/` with typed configuration, batch ingestion, structured logging, and testable adapters.
+
+## Injury report coder
+
+**Live:** [injury report coder](https://siddhantdamre.github.io/Cons.trukt/coder.html) · **Data:** [`docs/data/sir/`](docs/data/sir/)
+
+Every serious workplace injury in the US gets coded by hand into the BLS OIICS system (event,
+nature, body part, source) by OSHA staff, insurers and safety teams. This page does it in the
+browser. Paste a narrative and it suggests OIICS 3 codes. It marks a code **auto** only when its
+confidence passed a threshold that kept accepted codes at least 95% correct on later reports.
+It also checks OSHA's 8-hour and 24-hour reporting deadlines (29 CFR 1904.39) and shows the most
+similar real construction reports. A monthly GitHub Actions job downloads OSHA's newest file,
+retrains, and publishes only if the newest months are coded at least as well as before.
+
+**Data:** OSHA Severe Injury Reports, 107,683 reports from January 2015 to January 2026, of which
+19,321 are from construction employers. Federal OSHA jurisdiction only.
+
+**Finding 1: the codes changed meaning in 2024.** OSHA switched these reports from OIICS 2.01 to
+3.x for events from 2024. 116 event codes appear in both versions, and **113 of them mean
+something different**. Code 6213 was "struck by swinging part of powered vehicle" and is now
+"non-venomous animal bites". 21,911 reports carry one of these reused codes, so counting a code
+across 2015 to 2025 without its version silently mixes unrelated injuries. The version is not
+in the file. `sir/load.mjs` infers it per field from the (code, title) pairs seen before and
+after the switch.
+
+**Finding 2: the old data does not help a new coder, and naive pooling ruins it.** Results on the
+5,568 newest reports (July 2025 to January 2026; trained on events before April 2025):
+
+| Event group (33 classes) | Accuracy | Coded automatically at the 95% threshold (accuracy of those) |
+|---|---|---|
+| Most common class | 21.7% | - |
+| Naive Bayes | 77.5% | 47.8% (95.1%) |
+| **Logistic regression, OIICS 3 only** | **79.5%** | **53.5% (95.6%)** |
+| + 88,250 older reports, codes taken as-is | 25.6% | 2.9% (89.0%) |
+| + older reports mapped by identical title | 79.1% | 51.9% (95.9%) |
+| + older reports mapped by a crosswalk learned from the model | 78.9% | 57.5% (94.7%) |
+
+**Finding 3: the exception is a rare, well-defined code.** The 3.x training data has only 23
+trench cave-ins, and the 3.x-only model **never** predicted the collapse group on the test
+months (0 of 16). Adding the 97 older cave-in reports, mapped by definition (2.01 651
+"Excavation or trenching cave-in" to 3.x 632), raised recall to 8 of 16 (95% CI 0.28 to 0.72,
+precision 0.8). Overall accuracy was unchanged. The deployed model includes this mapping
+([`sir/collapse.mjs`](sir/collapse.mjs)).
+
+**Deployed browser model** (2.6 MB, pruned; accuracy on the same test months / share coded
+automatically / accuracy of those): event code (217 classes) 55.9% / 12% / 97%; event group
+80.3% / 56% / 95%; nature group 89.3% / 86% / 95%; body part group 79.0% / 66% / 95%; source
+group 68.5% / 34% / 95%. Human coders also disagree at the full-code level. A 2020 study of
+agricultural injury narratives found coders agreed on only 40% of 4-digit event codes.
+
+**Cave-ins in the data:** 113 reports from 2015 to 2025, 15 of them in 2025 (up from 7 in 2024).
+81% led to an OSHA inspection, against 38% of construction reports overall.
+
+**Prior work:** BLS has autocoded SOII narratives since 2014. It started with logistic
+regression, later moved to neural networks ([Measure 2017](https://www.bls.gov/iif/automated-coding/deep-neural-networks.pdf)),
+and published an archived training repository. NIOSH ran an OIICS autocoding challenge, and
+papers report about 89% event accuracy with BERT on OSHA narratives. All of these target OIICS
+2.01 or earlier, or are not open. This coder targets OIICS 3, abstains instead of guessing, is
+tested forward in time, and runs offline in a browser.
+
+**Limits:** These months were looked at while fixing a tokenizer bug and while adding the
+cave-in mapping, so they are not a pristine hold-out. Each monthly retrain is scored on newer
+reports. Labels are OSHA's codes, which contain coder error. Severe injuries only, federal
+jurisdiction only. The coder suggests codes; it does not replace a trained coder.
+
+```bash
+node sir/fetch.mjs                 # download OSHA's latest SIR file (~16 MB zip)
+node sir/experiment.mjs            # time-forward evaluation, writes docs/data/sir/autocode.json
+node sir/collapse.mjs              # cave-in mapping test
+node sir/deploy.mjs                # browser model, docs/data/sir/model.json
+node sir/insights.mjs              # construction findings
+node --test sir/sir.test.mjs       # tests (no download needed)
+```
 
 ## Headline: the 1.000 scores did not survive a blind test
 

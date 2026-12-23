@@ -1,0 +1,65 @@
+{
+ "mapping": {
+  "651": "632",
+  "656": "633"
+ },
+ "old_reports_added": 97,
+ "by_code": {
+  "651": 91,
+  "656": 6
+ },
+ "results": {
+  "event group (2-digit)": {
+   "oiics3_only": {
+    "accuracy": 0.795,
+    "target": "63",
+    "n": 16,
+    "recall": 0,
+    "recall_ci95": [
+     0,
+     0.19
+    ],
+    "precision": null,
+    "predicted": 0
+   },
+   "with_mapped_cave_ins": {
+    "accuracy": 0.797,
+    "target": "63",
+    "n": 16,
+    "recall": 0.5,
+    "recall_ci95": [
+     0.28,
+     0.72
+    ],
+    "precision": 0.8,
+    "predicted": 10
+   }
+  },
+  "event code": {
+   "oiics3_only": {
+    "accuracy": 0.546,
+    "target": "632",
+    "n": 9,
+    "recall": 0,
+    "recall_ci95": [
+     0,
+     0.3
+    ],
+    "precision": null,
+    "predicted": 0
+   },
+   "with_mapped_cave_ins": {
+    "accuracy": 0.547,
+    "target": "632",
+    "n": 9,
+    "recall": 0.89,
+    "recall_ci95": [
+     0.56,
+     0.98
+    ],
+    "precision": 0.5,
+    "predicted": 16
+   }
+  }
+ }
+}

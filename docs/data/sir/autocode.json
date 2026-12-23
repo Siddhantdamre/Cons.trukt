@@ -1,0 +1,438 @@
+{
+ "data": {
+  "rows": 107683,
+  "v3": 19433,
+  "v2": 88250,
+  "train": 11420,
+  "val": 2445,
+  "test": 5568,
+  "vocab": 26168,
+  "split": {
+   "val_from": "2025-04-01",
+   "test_from": "2025-07-01",
+   "test_to": "2026-01-31"
+  }
+ },
+ "tasks": {
+  "event": {
+   "classes": 217,
+   "methods": {
+    "majority": {
+     "accuracy": 0.121
+    },
+    "naive_bayes": {
+     "accuracy": 0.534,
+     "macro_f1": 0.152,
+     "seconds": 2.4,
+     "at90": {
+      "threshold": 1,
+      "coverage": 0.136,
+      "accuracy": 0.889
+     },
+     "at95": {
+      "threshold": 1,
+      "coverage": 0.036,
+      "accuracy": 0.931
+     }
+    },
+    "logreg": {
+     "accuracy": 0.546,
+     "macro_f1": 0.135,
+     "seconds": 18.8,
+     "at90": {
+      "threshold": 0.62,
+      "coverage": 0.274,
+      "accuracy": 0.888
+     },
+     "at95": {
+      "threshold": 0.901,
+      "coverage": 0.089,
+      "accuracy": 0.976
+     }
+    },
+    "pooled_naive": {
+     "accuracy": 0.462,
+     "macro_f1": 0.106,
+     "seconds": 38,
+     "at90": {
+      "threshold": 0.796,
+      "coverage": 0.108,
+      "accuracy": 0.935
+     },
+     "at95": {
+      "threshold": 0.865,
+      "coverage": 0.074,
+      "accuracy": 0.969
+     }
+    },
+    "pooled_title_crosswalk": {
+     "accuracy": 0.516,
+     "macro_f1": 0.124,
+     "seconds": 42.6,
+     "at90": {
+      "threshold": 0.787,
+      "coverage": 0.163,
+      "accuracy": 0.902
+     },
+     "at95": {
+      "threshold": 0.936,
+      "coverage": 0.048,
+      "accuracy": 0.97
+     }
+    },
+    "pooled_learned_crosswalk": {
+     "accuracy": 0.53,
+     "macro_f1": 0.096,
+     "seconds": 73.6,
+     "at90": {
+      "threshold": 0.876,
+      "coverage": 0.193,
+      "accuracy": 0.9
+     },
+     "at95": {
+      "threshold": 0.979,
+      "coverage": 0.039,
+      "accuracy": 0.944
+     }
+    }
+   },
+   "deployed": {
+    "accuracy_on_test": 0.559,
+    "auto_at_95": {
+     "coverage": 0.121,
+     "accuracy": 0.967
+    },
+    "terms": 8617,
+    "trained_on": "OIICS 3 rows before 2025-07-01 + 97 mapped 2.01 cave-ins"
+   }
+  },
+  "event2": {
+   "classes": 33,
+   "methods": {
+    "majority": {
+     "accuracy": 0.217
+    },
+    "naive_bayes": {
+     "accuracy": 0.775,
+     "macro_f1": 0.411,
+     "seconds": 0.1,
+     "at90": {
+      "threshold": 1,
+      "coverage": 0.676,
+      "accuracy": 0.906
+     },
+     "at95": {
+      "threshold": 1,
+      "coverage": 0.478,
+      "accuracy": 0.951
+     }
+    },
+    "logreg": {
+     "accuracy": 0.795,
+     "macro_f1": 0.395,
+     "seconds": 0.6,
+     "at90": {
+      "threshold": 0.523,
+      "coverage": 0.721,
+      "accuracy": 0.905
+     },
+     "at95": {
+      "threshold": 0.715,
+      "coverage": 0.535,
+      "accuracy": 0.956
+     }
+    },
+    "pooled_naive": {
+     "accuracy": 0.256,
+     "macro_f1": 0.225,
+     "seconds": 11.4,
+     "at90": {
+      "threshold": 0.944,
+      "coverage": 0.034,
+      "accuracy": 0.889
+     },
+     "at95": {
+      "threshold": 0.952,
+      "coverage": 0.029,
+      "accuracy": 0.89
+     }
+    },
+    "pooled_title_crosswalk": {
+     "accuracy": 0.791,
+     "macro_f1": 0.393,
+     "seconds": 4.7,
+     "at90": {
+      "threshold": 0.522,
+      "coverage": 0.719,
+      "accuracy": 0.904
+     },
+     "at95": {
+      "threshold": 0.746,
+      "coverage": 0.519,
+      "accuracy": 0.959
+     }
+    },
+    "pooled_learned_crosswalk": {
+     "accuracy": 0.789,
+     "macro_f1": 0.347,
+     "seconds": 7.5,
+     "at90": {
+      "threshold": 0.577,
+      "coverage": 0.736,
+      "accuracy": 0.901
+     },
+     "at95": {
+      "threshold": 0.76,
+      "coverage": 0.575,
+      "accuracy": 0.947
+     }
+    }
+   },
+   "deployed": {
+    "accuracy_on_test": 0.803,
+    "auto_at_95": {
+     "coverage": 0.563,
+     "accuracy": 0.954
+    },
+    "terms": 14372,
+    "trained_on": "OIICS 3 rows before 2025-07-01 + 97 mapped 2.01 cave-ins"
+   }
+  },
+  "nature2": {
+   "classes": 22,
+   "methods": {
+    "majority": {
+     "accuracy": 0.647
+    },
+    "naive_bayes": {
+     "accuracy": 0.833,
+     "macro_f1": 0.456,
+     "seconds": 0.1,
+     "at90": {
+      "threshold": 0.979,
+      "coverage": 0.814,
+      "accuracy": 0.889
+     },
+     "at95": {
+      "threshold": 1,
+      "coverage": 0.506,
+      "accuracy": 0.955
+     }
+    },
+    "logreg": {
+     "accuracy": 0.882,
+     "macro_f1": 0.468,
+     "seconds": 0.5,
+     "at90": {
+      "threshold": 0.382,
+      "coverage": 0.96,
+      "accuracy": 0.903
+     },
+     "at95": {
+      "threshold": 0.599,
+      "coverage": 0.835,
+      "accuracy": 0.951
+     }
+    }
+   },
+   "deployed": {
+    "accuracy_on_test": 0.893,
+    "auto_at_95": {
+     "coverage": 0.857,
+     "accuracy": 0.954
+    },
+    "terms": 9897,
+    "trained_on": "OIICS 3 rows before 2025-07-01"
+   }
+  },
+  "part2": {
+   "classes": 34,
+   "methods": {
+    "majority": {
+     "accuracy": 0.291
+    },
+    "naive_bayes": {
+     "accuracy": 0.683,
+     "macro_f1": 0.365,
+     "seconds": 0.2,
+     "at90": {
+      "threshold": 1,
+      "coverage": 0.559,
+      "accuracy": 0.896
+     },
+     "at95": {
+      "threshold": 1,
+      "coverage": 0.448,
+      "accuracy": 0.947
+     }
+    },
+    "logreg": {
+     "accuracy": 0.778,
+     "macro_f1": 0.45,
+     "seconds": 1,
+     "at90": {
+      "threshold": 0.373,
+      "coverage": 0.751,
+      "accuracy": 0.903
+     },
+     "at95": {
+      "threshold": 0.542,
+      "coverage": 0.637,
+      "accuracy": 0.951
+     }
+    }
+   },
+   "deployed": {
+    "accuracy_on_test": 0.79,
+    "auto_at_95": {
+     "coverage": 0.659,
+     "accuracy": 0.95
+    },
+    "terms": 14154,
+    "trained_on": "OIICS 3 rows before 2025-07-01"
+   }
+  },
+  "source2": {
+   "classes": 65,
+   "methods": {
+    "majority": {
+     "accuracy": 0.176
+    },
+    "naive_bayes": {
+     "accuracy": 0.621,
+     "macro_f1": 0.327,
+     "seconds": 1,
+     "at90": {
+      "threshold": 1,
+      "coverage": 0.349,
+      "accuracy": 0.911
+     },
+     "at95": {
+      "threshold": 1,
+      "coverage": 0.19,
+      "accuracy": 0.943
+     }
+    },
+    "logreg": {
+     "accuracy": 0.67,
+     "macro_f1": 0.32,
+     "seconds": 4.6,
+     "at90": {
+      "threshold": 0.558,
+      "coverage": 0.447,
+      "accuracy": 0.91
+     },
+     "at95": {
+      "threshold": 0.713,
+      "coverage": 0.328,
+      "accuracy": 0.952
+     }
+    }
+   },
+   "deployed": {
+    "accuracy_on_test": 0.685,
+    "auto_at_95": {
+     "coverage": 0.344,
+     "accuracy": 0.951
+    },
+    "terms": 17103,
+    "trained_on": "OIICS 3 rows before 2025-07-01"
+   }
+  }
+ },
+ "crosswalk": {
+  "v2_codes": 357,
+  "learned_mapped": 89,
+  "rows_mapped_learned": 55990,
+  "title_mapped": 52,
+  "rows_mapped_title": 20663,
+  "learned_maps_code_to_itself": 3,
+  "learned_agrees_with_title": "6/14"
+ },
+ "confident_errors": [
+  {
+   "id": "20251111344",
+   "conf": 0.956,
+   "coded": "4112 Fall to lower level from collapsing structure or equipment 6 to 30 feet",
+   "predicted": "4142",
+   "text": "An employee fell approximately 8 feet from a drop ceiling to the ground below, resulting in a back injury."
+  },
+  {
+   "id": "2025077351",
+   "conf": 0.955,
+   "coded": "6431 Struck by object dropped by person",
+   "predicted": "6439",
+   "text": "A bundle of steel tubing, weighing about 2,800 pounds, had slid off the forks of a forklift and fallen to the ground. An employee was helping the forklift operator pick up the tubing using straps that were part of the st"
+  },
+  {
+   "id": "20251010326",
+   "conf": 0.943,
+   "coded": "653 Caught, entangled in running powered equipment normal operation",
+   "predicted": "652",
+   "text": "An employee was cleaning the floor by a belt conveyor when their right arm contacted the pulley/belting. His arm was pulled into the conveyor assembly, resulting in a fracture to his upper arm."
+  },
+  {
+   "id": "2025099530",
+   "conf": 0.942,
+   "coded": "4112 Fall to lower level from collapsing structure or equipment 6 to 30 feet",
+   "predicted": "4142",
+   "text": "An employee was doing masonry work near a foundation wall. The platform he was standing on collapsed and he fell approximately 7 feet to the ground below. The employee sustained fractured ribs."
+  },
+  {
+   "id": "2025076520",
+   "conf": 0.939,
+   "coded": "664 Caught or wedged between objects nonrunning",
+   "predicted": "652",
+   "text": "The injured employee was cleaning parts inside a machine that makes boxes. She went to grab a piece of material when while the chain and sprocket was being manually moved and her left index finger was caught in the mecha"
+  },
+  {
+   "id": "2026010725",
+   "conf": 0.932,
+   "coded": "4122 Fall to lower level resulting from exposure or contact 6 to 30 feet",
+   "predicted": "4142",
+   "text": "An employee was climbing a mobile scaffold when he struck his hard hat on existing pipe and fell approximately 8 feet to the ground below. The employee sustained fractures to two ribs and his shoulder."
+  },
+  {
+   "id": "20251010663",
+   "conf": 0.929,
+   "coded": "650 Struck by running powered equipment unspecified",
+   "predicted": "652",
+   "text": "An employee's right middle fingertip was caught between a chain and a sprocket in a machine. The fingertip was amputated. The machine was unguarded at the time."
+  },
+  {
+   "id": "2025076523",
+   "conf": 0.924,
+   "coded": "652 Struck by running powered equipment during maintenance, cleaning, testing",
+   "predicted": "653",
+   "text": "An employee was operating a double folding machine and positioning a piece of metal trim in the folding clamps for a test bend. The machine activated and the crank (lower control arm that bends the trim) came up and cut "
+  },
+  {
+   "id": "2026010065",
+   "conf": 0.924,
+   "coded": "4311 Fall on same level resulting in exposure or contact",
+   "predicted": "4312",
+   "text": "An employee was walking backward, moving a wheeled fixture with another employee. The employee tripped and fell, and the fixture amputated their finger."
+  },
+  {
+   "id": "2026010603",
+   "conf": 0.919,
+   "coded": "4319 Fall on same level n.e.c.",
+   "predicted": "4312",
+   "text": "An employee was walking up a slanted walkway when they tripped on an overhang of the walkway and fell to the ground. They were hospitalized with a fractured back."
+  },
+  {
+   "id": "2025088010",
+   "conf": 0.917,
+   "coded": "650 Struck by running powered equipment unspecified",
+   "predicted": "653",
+   "text": "An employee was operating a wire counting machine when his glove was caught and pulled his right hand in. The employee was hospitalized with a partial amputation of his middle finger and the loss of the ring fingertip."
+  },
+  {
+   "id": "2026010203",
+   "conf": 0.916,
+   "coded": "652 Struck by running powered equipment during maintenance, cleaning, testing",
+   "predicted": "653",
+   "text": "An employee was operating a brake press when a part in the machine dislodged. The employee's hands were then caught in the machine and they were hospitalized with fractured hands."
+  }
+ ]
+}

@@ -10,3 +10,4 @@ env/
 .codex-deps/
 artifacts/
 results/
+/data/

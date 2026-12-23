@@ -1,0 +1,41 @@
+name: sir-model
+# Monthly: download OSHA's latest severe-injury file, retrain the OIICS 3 coder on a time-forward
+# split, and publish the new model only if it codes the newest months at least as well as the
+# published one (within 1 point of accuracy on the event group).
+on:
+  schedule:
+    - cron: "23 4 3 * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  retrain:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node sir/fetch.mjs
+      - name: Keep the published scores for the gate
+        run: cp docs/data/sir/autocode.json /tmp/published.json
+      - run: node sir/experiment.mjs "$(cat data/sir/LATEST)"
+      - run: node sir/collapse.mjs "$(cat data/sir/LATEST)"
+      - run: node sir/deploy.mjs "$(cat data/sir/LATEST)"
+      - run: node sir/insights.mjs "$(cat data/sir/LATEST)"
+      - name: Gate
+        run: |
+          node -e '
+            const a = require("/tmp/published.json").tasks.event2.methods.logreg.accuracy;
+            const b = require("./docs/data/sir/autocode.json").tasks.event2.methods.logreg.accuracy;
+            console.log("published", a, "new", b);
+            if (b < a - 0.01) { console.log("::error::new model is worse on the newest months"); process.exit(1); }'
+      - run: node --test sir/sir.test.mjs docs/engine.test.mjs
+      - name: Publish
+        run: |
+          if git diff --quiet -- docs/data/sir; then echo "No change."; exit 0; fi
+          git config user.name "sir-model[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data/sir
+          git commit -m "Retrain OIICS 3 coder on $(basename "$(cat data/sir/LATEST)")"
+          git push

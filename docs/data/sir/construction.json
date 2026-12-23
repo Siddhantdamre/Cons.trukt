@@ -1,0 +1,1310 @@
+{
+ "source": "OSHA Severe Injury Reports, federal OSHA jurisdiction, January 2015 to 2026-01-31",
+ "reports": 107683,
+ "construction": 19321,
+ "oiics": {
+  "v2_rows": 88250,
+  "v3_rows": 19433,
+  "event_codes_in_both": 116,
+  "reused_with_new_meaning": 113,
+  "rows_with_reused_codes": 21911,
+  "examples": [
+   {
+    "code": "4312",
+    "v2": "Fall from collapsing structure or equipment 6 to 10 feet",
+    "v3": "Fall on same level due to slip or trip"
+   },
+   {
+    "code": "313",
+    "v2": "Vehicle or machinery fire",
+    "v3": "Explosion of pressure vessel, piping, or tire"
+   },
+   {
+    "code": "650",
+    "v2": "Struck, caught, or crushed in collapsing structure, equipment, or material, unspecified",
+    "v3": "Struck by running powered equipment unspecified"
+   },
+   {
+    "code": "4122",
+    "v2": "Trip on uneven surface without fall",
+    "v3": "Fall to lower level resulting from exposure or contact 6 to 30 feet"
+   },
+   {
+    "code": "314",
+    "v2": "Ignition of clothing from controlled heat source",
+    "v3": "Explosion of nonpressurized vapors, gases, or liquids"
+   },
+   {
+    "code": "2732",
+    "v2": "Ran off driving surface, nonroadway",
+    "v3": "Nonroadway noncollision fall or jump from and struck by moving vehicle"
+   },
+   {
+    "code": "60",
+    "v2": "Contact with objects and equipment, unspecified",
+    "v3": "Contact incidents unspecified"
+   },
+   {
+    "code": "4120",
+    "v2": "Trip without fall, unspecified",
+    "v3": "Fall to lower level resulting from exposure or contact unspecified"
+   }
+  ]
+ },
+ "by_year": {
+  "2015": {
+   "reports": 9823,
+   "construction": 1711,
+   "inspected": 3706,
+   "construction_inspected": 662,
+   "amputations": 2702,
+   "cave_ins": 5
+  },
+  "2016": {
+   "reports": 10084,
+   "construction": 1867,
+   "inspected": 3538,
+   "construction_inspected": 723,
+   "amputations": 2696,
+   "cave_ins": 9
+  },
+  "2017": {
+   "reports": 10445,
+   "construction": 1862,
+   "inspected": 3498,
+   "construction_inspected": 692,
+   "amputations": 2820,
+   "cave_ins": 17
+  },
+  "2018": {
+   "reports": 11156,
+   "construction": 1969,
+   "inspected": 3789,
+   "construction_inspected": 734,
+   "amputations": 2870,
+   "cave_ins": 12
+  },
+  "2019": {
+   "reports": 11071,
+   "construction": 1956,
+   "inspected": 3776,
+   "construction_inspected": 774,
+   "amputations": 2836,
+   "cave_ins": 11
+  },
+  "2020": {
+   "reports": 8915,
+   "construction": 1729,
+   "inspected": 2454,
+   "construction_inspected": 559,
+   "amputations": 2340,
+   "cave_ins": 12
+  },
+  "2021": {
+   "reports": 8703,
+   "construction": 1528,
+   "inspected": 2777,
+   "construction_inspected": 548,
+   "amputations": 2286,
+   "cave_ins": 12
+  },
+  "2022": {
+   "reports": 9110,
+   "construction": 1516,
+   "inspected": 3073,
+   "construction_inspected": 598,
+   "amputations": 2393,
+   "cave_ins": 7
+  },
+  "2023": {
+   "reports": 8943,
+   "construction": 1626,
+   "inspected": 3135,
+   "construction_inspected": 637,
+   "amputations": 2422,
+   "cave_ins": 6
+  },
+  "2024": {
+   "reports": 9034,
+   "construction": 1618,
+   "inspected": 3129,
+   "construction_inspected": 637,
+   "amputations": 2425,
+   "cave_ins": 7
+  },
+  "2025": {
+   "reports": 9616,
+   "construction": 1790,
+   "inspected": 2859,
+   "construction_inspected": 630,
+   "amputations": 2376,
+   "cave_ins": 15
+  }
+ },
+ "inspection_rate": {
+  "all": 0.334,
+  "construction": 0.375,
+  "cave_ins": 0.805
+ },
+ "construction_event_groups_2024_2025": [
+  {
+   "group": "41",
+   "reports": 1213,
+   "top": "Other fall to lower level 6 to 30 feet"
+  },
+  {
+   "group": "64",
+   "reports": 533,
+   "top": "Struck by other falling object n.e.c."
+  },
+  {
+   "group": "65",
+   "reports": 418,
+   "top": "Caught, entangled in running powered equipment normal operation"
+  },
+  {
+   "group": "66",
+   "reports": 242,
+   "top": "Caught or wedged between objects nonrunning"
+  },
+  {
+   "group": "51",
+   "reports": 191,
+   "top": "Exposure to electric arc"
+  },
+  {
+   "group": "43",
+   "reports": 167,
+   "top": "Fall on same level due to slip or trip"
+  },
+  {
+   "group": "25",
+   "reports": 159,
+   "top": "Pedestrian struck by vehicle in nonroadway area unspecified"
+  },
+  {
+   "group": "53",
+   "reports": 140,
+   "top": "Exposure to environmental heat outdoor"
+  },
+  {
+   "group": "27",
+   "reports": 90,
+   "top": "Nonroadway noncollision vehicle overturn"
+  },
+  {
+   "group": "32",
+   "reports": 42,
+   "top": "Flash fire"
+  },
+  {
+   "group": "60",
+   "reports": 42,
+   "top": "Contact incidents unspecified"
+  },
+  {
+   "group": "63",
+   "reports": 34,
+   "top": "Collapse, engulfment open trench or excavation"
+  },
+  {
+   "group": "55",
+   "reports": 22,
+   "top": "Exposure through intact tissue"
+  },
+  {
+   "group": "31",
+   "reports": 18,
+   "top": "Explosion of pressure vessel, piping, or tire"
+  },
+  {
+   "group": "71",
+   "reports": 18,
+   "top": "Overexertion while materials moving by hand"
+  },
+  {
+   "group": "26",
+   "reports": 15,
+   "top": "Roadway collision with other vehicle(s) unspecified"
+  },
+  {
+   "group": "22",
+   "reports": 12,
+   "top": "Fall, contact incident onboard water vehicle"
+  },
+  {
+   "group": "73",
+   "reports": 11,
+   "top": "Twisting, reaching, bending"
+  },
+  {
+   "group": "42",
+   "reports": 10,
+   "top": "Slip, trip, stumble while stepping between levels"
+  },
+  {
+   "group": "62",
+   "reports": 7,
+   "top": "Venomous animal bite except \"bugs\""
+  },
+  {
+   "group": "40",
+   "reports": 6,
+   "top": "Fall, slip, trip unspecified"
+  },
+  {
+   "group": "99",
+   "reports": 6,
+   "top": "Event or exposure unspecified"
+  },
+  {
+   "group": "11",
+   "reports": 4,
+   "top": "Shooting by other person"
+  },
+  {
+   "group": "61",
+   "reports": 3,
+   "top": "Contact with other person, nonviolent or intent unknown n.e.c."
+  },
+  {
+   "group": "54",
+   "reports": 2,
+   "top": "Exposure to change in water pressure"
+  },
+  {
+   "group": "23",
+   "reports": 1,
+   "top": "Non-passenger struck by rail vehicle"
+  },
+  {
+   "group": "56",
+   "reports": 1,
+   "top": "Oxygen displacement"
+  },
+  {
+   "group": "69",
+   "reports": 1,
+   "top": "Contact n.e.c."
+  }
+ ],
+ "cave_ins": [
+  {
+   "id": "20251212060",
+   "date": "2025-12-08",
+   "state": "ALABAMA",
+   "city": "EUFAULA",
+   "employer": "L&K Contracting Co., Inc.",
+   "inspection": "1864641",
+   "text": "An employee was laying water pipe in a trench. He noticed the right sidewall had a crack in it and was walking to exit the trench when the sidewall collapsed, burying him from the waist down. He was hospitalized, having suffered a broken right hip and two broken vertebrae."
+  },
+  {
+   "id": "20251111409",
+   "date": "2025-11-17",
+   "state": "TEXAS",
+   "city": "ARLINGTON",
+   "employer": "Everflow Plumbing, Heating & Air",
+   "inspection": "1859803",
+   "text": "An employee was using a hammer to break away old existing sewer pipe from underneath a building. A section of dirt/rock fell from the side of the underground tunnel wall onto the employee's legs. The employee sustained two broken legs."
+  },
+  {
+   "id": "20251010647",
+   "date": "2025-10-25",
+   "state": "TEXAS",
+   "city": "TILDEN",
+   "employer": "Varas Energy Operating Company, LLC",
+   "inspection": "1857916",
+   "text": "An employee was standing in an excavation, about 12 feet deep, to check a natural gas pipeline for leaks. The excavation's sides sloughed, and the employee was buried up to the waist. The employee suffered a broken left lower leg."
+  },
+  {
+   "id": "2025099226",
+   "date": "2025-09-15",
+   "state": "PENNSYLVANIA",
+   "city": "CROYDON",
+   "employer": "EJ Montgomery Contractors Inc.",
+   "inspection": "1851736",
+   "text": "An employee was working in a trench that was 3.5 feet deep when soil fell and hit them, resulting in an injury to their pelvis. The employee was hospitalized."
+  },
+  {
+   "id": "2025098846",
+   "date": "2025-09-04",
+   "state": "TEXAS",
+   "city": "BAYTOWN",
+   "employer": "Precise Services, Inc.",
+   "inspection": null,
+   "text": "An employee went to verify whether the pipe boxes inside a trench contained water. He entered the trench and went to clean the boxes. A wall of dirt collapsed and struck him on the back. He was partially buried up to his hips. His left leg was completely stuck, and the dirt remained pressing against his back. The employee was hospitalized with a sprained left ankle and back pain."
+  },
+  {
+   "id": "2025088493",
+   "date": "2025-08-25",
+   "state": "ILLINOIS",
+   "city": "CARPENTERSVILLE",
+   "employer": "MARTAM CONSTRUCTION, INC.",
+   "inspection": "1846427",
+   "text": "An employee was digging in an excavation less than five feet deep to locate existing underground utilities. Side wall shear occurred in the excavation and the employee was struck by loose pieces of asphalt pavement and soil in the lower half of their body. The employee sustained a fractured pelvis."
+  },
+  {
+   "id": "2025077472",
+   "date": "2025-07-30",
+   "state": "GEORGIA",
+   "city": "SANDY SPRINGS",
+   "employer": "GEORGIA DEVELOPMENT PARTNERS, LLC",
+   "inspection": "1842451",
+   "text": "On July 30, 2025, at approximately 8:30 AM, an employee was installing a storm drain pipe in a trench that was approximately 14 feet deep. While working near the edge of the trench, the employee exited the trench box. A section of the trench wall collapsed, striking the employee and causing him to fall into an adjacent manhole box within the trench. The employee sustained a dislocated shoulder and a fractured femur."
+  },
+  {
+   "id": "2025076901",
+   "date": "2025-07-16",
+   "state": "NEBRASKA",
+   "city": "GRAND ISLAND",
+   "employer": "FDR Construction LLC",
+   "inspection": "1839009",
+   "text": "Employees were working to apply sealant to a customer's leaking foundation. The injured employee was digging out dirt and passing it to another worker. The hole that was being dug collapsed and the injured employee became trapped in dirt/mud from the waist down. The employee sustained a fractured pelvis."
+  },
+  {
+   "id": "2025066081",
+   "date": "2025-06-25",
+   "state": "COLORADO",
+   "city": "COLORADO SPRINGS",
+   "employer": "A&E Excavation Services, LLC",
+   "inspection": "1834234",
+   "text": "An employee was digging out and cleaning a 10-foot deep trench he'd just finished excavating. He climbed into the trench to conduct a sewer line repair and the trench collapsed on top of him. As a result of the cave-in, another employee jumped into the trench to save him, causing further injury. The employee was severely bruised and was hospitalized."
+  },
+  {
+   "id": "2025065424",
+   "date": "2025-06-06",
+   "state": "MAINE",
+   "city": "HOULTON",
+   "employer": "Alan Trombley Construction, Inc.",
+   "inspection": "1830062",
+   "text": "An employee was climbing a ladder to get out of a trench when the trench collapsed. The employee's leg was trapped in soil and their ankle was fractured."
+  },
+  {
+   "id": "2025054091",
+   "date": "2025-05-01",
+   "state": "GEORGIA",
+   "city": "SMYRNA",
+   "employer": "CREATIVE MULTICARE, LLC",
+   "inspection": null,
+   "text": "On May 1, 2025, an employee was cutting a pipe while working inside a trench that was 20' long x 3.5' deep x 4.5' wide. A shaft of dirt fell onto the employee's leg. The employee sustained an injury to their anterior tibial artery."
+  },
+  {
+   "id": "2025043357",
+   "date": "2025-04-10",
+   "state": "TEXAS",
+   "city": "PRINCETON",
+   "employer": "MC UNDERGROUND UTILITIES, LLC",
+   "inspection": "1818710",
+   "text": "Two employees were working in a 6- to 8-foot trench when it collapsed on them. One employee suffered broken ribs and broken lower-back vertebra; the other employee suffered a broken femur."
+  },
+  {
+   "id": "2025032159",
+   "date": "2025-03-06",
+   "state": "TEXAS",
+   "city": "SHENANDOAH",
+   "employer": "ISJ Underground Utilities LLC",
+   "inspection": null,
+   "text": "An employee was working in a trench and exiting the trench using a ladder when the trench collapsed on him. He fell from the ladder and suffered a fractured left leg."
+  },
+  {
+   "id": "20250213399",
+   "date": "2025-02-06",
+   "state": "NORTH CAROLINA",
+   "city": "GREENSBORO",
+   "employer": "City of Greensboro - Water Resources",
+   "inspection": null,
+   "text": "An employee was repairing a sewer line inside an eight-foot-deep trench box when part of the trench wall collapsed. The employee was hospitalized with a broken left leg and required surgery."
+  },
+  {
+   "id": "2025021163",
+   "date": "2025-02-05",
+   "state": "ALABAMA",
+   "city": "MADISON",
+   "employer": "Jordan Excavating Company, LLC",
+   "inspection": "1809434",
+   "text": "On February 5, 2025, an employee was inside an excavation cleaning a suction pipe that was removing water from the area. Soil began to slide and struck the employee in the back, which caused the employee's chest to strike the pipe. The employee suffered a broken collarbone and was hospitalized."
+  },
+  {
+   "id": "20241211899",
+   "date": "2024-12-27",
+   "state": "FLORIDA",
+   "city": "SAINT AUGUSTINE",
+   "employer": "Mclain Site Solutions, Inc",
+   "inspection": "1795692",
+   "text": "An employee was working inside a trench when the trench caved in after it started raining. The employee became trapped in dirt and they sustained a right knee dislocation."
+  },
+  {
+   "id": "20241211179",
+   "date": "2024-12-03",
+   "state": "KANSAS",
+   "city": "COLBY",
+   "employer": "Woofter Construction & Irrigation",
+   "inspection": "1792547",
+   "text": "An employee was in a trench working on a water/sewer line connection when the dirt started to shift and engulfed the employee up to his waist. He was trapped for approximately 1 hour and sustained fractures to the pelvis."
+  },
+  {
+   "id": "2024109636",
+   "date": "2024-10-16",
+   "state": "TEXAS",
+   "city": "SAN MARCOS",
+   "employer": "Dale Lowden Excavating LLC",
+   "inspection": "1782547",
+   "text": "On October 16, 2024, at approximately 11:00 a.m., an employee was working in a 6-foot-deep trench and cleaning an electrical conduit line with a shovel. As the employee was removing material from above the pipe, the west side of the trench collapsed and struck the employee in the lower back and torso, pinning him in the ditch. The employee was hospitalized with 12 fractured ribs and 4 fractured vertebrae in his lower back."
+  },
+  {
+   "id": "2024098217",
+   "date": "2024-09-04",
+   "state": "MAINE",
+   "city": "VAN BUREN",
+   "employer": "Soderberg Construction",
+   "inspection": "1773951",
+   "text": "An employee was installing piping in a trench that was 6-7 feet deep when the trench collapsed and soil pinned them up to their waist. The employee sustained a bruised bladder and fractures to their pelvis and sacrum."
+  },
+  {
+   "id": "2024076674",
+   "date": "2024-07-23",
+   "state": "TEXAS",
+   "city": "LUBBOCK",
+   "employer": "Shaw Services LLC",
+   "inspection": "1765330",
+   "text": "Employees were testing and repairing a sewer line while in a trench that was approximately 3.5 feet deep. Employee 1 was standing and employee 2 was squatting down to work on the line when the trench walls collapsed. Employee 2 was engulfed by the dirt. Both employees were transported to the hospital. Employee 1 was treated but not hospitalized. Employee 2 was hospitalized with a fractured pelvis and injury to the abdominal area."
+  },
+  {
+   "id": "2024065816",
+   "date": "2024-06-28",
+   "state": "OHIO",
+   "city": "TRENTON",
+   "employer": "Stahlheber Excavating, Inc.",
+   "inspection": "1761023",
+   "text": "On June 28, 2024, an employee was using a mini-excavator to dig a trench on a residential property. They got out of the mini-excavator and went into the trench to inspect the slopes. A large piece of dirt broke free from the trench and struck the employee. The employee was hospitalized with fractures to their right clavicle and ribs on the right side."
+  },
+  {
+   "id": "2024043024",
+   "date": "2024-04-05",
+   "state": "TEXAS",
+   "city": "HUMBLE",
+   "employer": "Environmental Allies Inc.",
+   "inspection": "1741429",
+   "text": "An employee was in a 13-foot trench busting concrete with a sledgehammer and a drill to fit a pipe in a junction box. The trench collapsed and dirt hit the back of his legs, causing him to hit his face on a piece of rebar and concrete. The employee suffered a puncture wound and fractures to his face below the right eye."
+  },
+  {
+   "id": "20231110693",
+   "date": "2023-11-20",
+   "state": "FLORIDA",
+   "city": "LUTZ",
+   "employer": "All South Electrical Constructors Inc.",
+   "inspection": "1712327",
+   "text": "An employee was doing electrical work in a trench when one of the trench walls caved in. The employee was struck by the soil and sustained fractures to their ribs and pelvis."
+  },
+  {
+   "id": "20231110452",
+   "date": "2023-11-13",
+   "state": "PENNSYLVANIA",
+   "city": "SOUTH WILLIAMSPORT",
+   "employer": "Glen O Hawbaker",
+   "inspection": "1710991",
+   "text": "An employee was working in a 4-foot-deep trench. A clay section of the trench wall fell in and struck her back. She suffered fractured vertebrae."
+  },
+  {
+   "id": "2023099046",
+   "date": "2023-09-30",
+   "state": "TEXAS",
+   "city": "LEANDER",
+   "employer": "Austin Engineering Company, Inc.",
+   "inspection": null,
+   "text": "An employee was in a 4-foot excavation laying pipe. The ditch gave way, falling onto the employee and fracturing his hip."
+  },
+  {
+   "id": "2023076033",
+   "date": "2023-07-07",
+   "state": "TEXAS",
+   "city": "LAREDO",
+   "employer": "Sal Construction Management, LLC",
+   "inspection": null,
+   "text": "An employee was kneeling in a 4-foot deep hole trying to fix a leak in the waterline. The sidewalls were wet and the dirt fell from behind the employee onto his left side and crushed him against the pipe. The employee was hospitalized for an injured liver."
+  },
+  {
+   "id": "2023054415",
+   "date": "2023-05-17",
+   "state": "TEXAS",
+   "city": "PRINCETON",
+   "employer": "MD Dirt LLC",
+   "inspection": "1671288",
+   "text": "Employees were checking a trench box for removal when the wall caved in, burying the employees. One employee was hospitalized for 8 rib fractures and a shoulder fracture. The other employee was also hospitalized."
+  },
+  {
+   "id": "2023010158",
+   "date": "2023-01-06",
+   "state": "KANSAS",
+   "city": "SALINA",
+   "employer": "Precision Plumbing LLC",
+   "inspection": "1642682",
+   "text": "Two employees were working in a trench when it collapsed. One employee was hospitalized."
+  },
+  {
+   "id": "2022087750",
+   "date": "2022-08-31",
+   "state": "PENNSYLVANIA",
+   "city": "RUSSELL",
+   "employer": "Verizon of PA, LLC",
+   "inspection": "1621744",
+   "text": "An employee was in a trench when its wall partially collapsed. The dirt broke the employee's ribs, and the employee was hospitalized."
+  },
+  {
+   "id": "2022076092",
+   "date": "2022-07-13",
+   "state": "TEXAS",
+   "city": "VAN ALSTYNE",
+   "employer": "Cardinal Strategies",
+   "inspection": "1608547",
+   "text": "Employees were installing an underground drainage line. The 6-foot ditch they were working in partially collapsed, and one employee was buried up to their upper thighs. The employee was bruised by the shoring equipment."
+  },
+  {
+   "id": "2022076004",
+   "date": "2022-07-11",
+   "state": "TEXAS",
+   "city": "HOUSTON",
+   "employer": "Fire Main Solutions, LLC",
+   "inspection": "1607477",
+   "text": "An employee was in a trench working to repair a leaking pipe when the trench wall collapsed onto him. He was hospitalized with a broken clavicle, broken ribs, and a bruised arm."
+  },
+  {
+   "id": "2022065500",
+   "date": "2022-06-23",
+   "state": "OHIO",
+   "city": "ASHTABULA",
+   "employer": "Union Industrial Contractors Inc.",
+   "inspection": "1603985",
+   "text": "A crew was installing a water line in a trench that was 5' 3\" deep when a trench wall caved in and pinned an employee, burying him in approximately one cubic yard of dirt. He was hospitalized for broken ribs. Cave-in protection was not used at the time."
+  },
+  {
+   "id": "2022043477",
+   "date": "2022-04-22",
+   "state": "NEBRASKA",
+   "city": "OMAHA",
+   "employer": "Fox Contracting LLC",
+   "inspection": "1591749",
+   "text": "An employee was digging an excavation to uncover a cut fiber optic cable. The employee climbed into the excavation when it collapsed onto him, resulting in hip pain."
+  },
+  {
+   "id": "2022021847",
+   "date": "2022-02-28",
+   "state": "TEXAS",
+   "city": "HUNTSVILLE",
+   "employer": "5-T Utilities, Inc.",
+   "inspection": null,
+   "text": "An employee had been leveling dirt to make pipe grade and was moving toward the other end of a trench box to exit the trench using a ladder. The soil above the trench box caved in, and the employee sustained a lumbar spine compression fracture."
+  },
+  {
+   "id": "2022010234",
+   "date": "2022-01-10",
+   "state": "TEXAS",
+   "city": "HOUSTON",
+   "employer": "Millis Development & Construction, Inc.",
+   "inspection": "1571932",
+   "text": "Employees were installing concrete blocks for a retaining wall and were working in an 8-foot-deep, 30-foot-long trench. The trench collapsed and the employees were struck by soil and concrete block. One employee was hospitalized for multiple broken bones."
+  },
+  {
+   "id": "20211210889",
+   "date": "2021-12-18",
+   "state": "GUAM",
+   "city": "YIGO",
+   "employer": "RELIABLE BUILDERS, INC.",
+   "inspection": null,
+   "text": "An employee was holding an elevation rod inside a 7- or 8-foot sewer trench. The trench collapsed and he was hospitalized."
+  },
+  {
+   "id": "20211210765",
+   "date": "2021-12-15",
+   "state": "FLORIDA",
+   "city": "PALM COAST",
+   "employer": "S.E. Cline Construction, Inc.",
+   "inspection": "1570040",
+   "text": "On December 15, 2021, at 10:50 AM, an employee was standing in 2 feet of water while guiding a crane operator, who was installing a 40-foot long concrete piling into a starter hole. The starter hole was created using a water jet, and as the concrete piling was being installed, the bank gave way, causing the employee's left foot to be caught between the wall of the hole and the concrete piling. The employee's left big toe was crushed, resulting in amputation."
+  },
+  {
+   "id": "20211210679",
+   "date": "2021-12-13",
+   "state": "COLORADO",
+   "city": "GREELEY",
+   "employer": "Bear Capital Ventures, Inc.",
+   "inspection": "1568641",
+   "text": "An employee was working on a sewer line in a trench less than 5 feet deep. A bank of the trench fell in and struck the employee, who suffered a broken pelvis."
+  },
+  {
+   "id": "2021109139",
+   "date": "2021-10-23",
+   "state": "TEXAS",
+   "city": "AUSTIN",
+   "employer": "D Guerra Construction LLC",
+   "inspection": "1560256",
+   "text": "Two employees were in a sewer line trench when it collapsed. One of them was buried completely and suffered swelling of the brain."
+  },
+  {
+   "id": "2021087207",
+   "date": "2021-08-23",
+   "state": "NEW YORK",
+   "city": "WARSAW",
+   "employer": "STC Construction, Inc.",
+   "inspection": null,
+   "text": "Employees were working in a 5-foot-deep trench. While an employee was repositioning pipes, the gravel layer toward the bottom of the trench gushed out of one of the sidewalls of the trench and engulfed his right foot, trapping him. Simultaneously, the force of the rushing soil pushed his lower right leg sideways. He suffered a broken tibia and was hospitalized."
+  },
+  {
+   "id": "2021075876",
+   "date": "2021-07-17",
+   "state": "TEXAS",
+   "city": "HOUSTON",
+   "employer": "Main Lane Industries, LLC",
+   "inspection": "1542626",
+   "text": "An employee was working in a trench excavation. A section of the excavation began to collapse, and the employee's leg was struck and broken by the falling soil as he tried to get out. He was hospitalized."
+  },
+  {
+   "id": "2021064786",
+   "date": "2021-06-12",
+   "state": "ILLINOIS",
+   "city": "CHILLICOTHE",
+   "employer": "SNC Solutions, Inc.",
+   "inspection": "1536237",
+   "text": "An employee was seated on a rebar mat that was at the bottom of an approximately 8 foot deep excavation. The employee was removing dirt by hand, next to the west wall of the excavation. A portion of the soil wall collapsed onto the employee. The employee was hospitalized with displaced vertebrae."
+  },
+  {
+   "id": "2021042882",
+   "date": "2021-04-07",
+   "state": "PENNSYLVANIA",
+   "city": "POTTSTOWN",
+   "employer": "Pottstown Division",
+   "inspection": null,
+   "text": "An employee was working in a trench making a pipe connection when the trench collapsed on the employee. The employee's leg was crushed."
+  },
+  {
+   "id": "2021032053",
+   "date": "2021-03-08",
+   "state": "LOUISIANA",
+   "city": "LAKE CHARLES",
+   "employer": "McManus Construction, LLC",
+   "inspection": "1520764",
+   "text": "An employee was installing drainage culverts in a trench bank. The trench bank caved in on the employee, who suffered injuries to the lungs, spleen, and liver. The employee was hospitalized."
+  },
+  {
+   "id": "2021031844",
+   "date": "2021-03-01",
+   "state": "FLORIDA",
+   "city": "KISSIMMEE",
+   "employer": "Jon M. Hall Company, LLC",
+   "inspection": "1520070",
+   "text": "An employee was standing in a 47-inch-deep ditch when dirt fell, pinning the employee's lower leg against a pipe. The employee's lower left leg was broken."
+  },
+  {
+   "id": "2021020947",
+   "date": "2021-02-02",
+   "state": "FLORIDA",
+   "city": "WESTON",
+   "employer": "Ram-Tech Construction Inc.",
+   "inspection": "1513138",
+   "text": "An employee was examining a conduit pipe in a 4-foot trench when he lost his balance and fell into the trench. The employee was then struck by soil when the wall of the trench collapsed, resulting in an injured spleen."
+  },
+  {
+   "id": "2021010783",
+   "date": "2021-01-28",
+   "state": "OHIO",
+   "city": "CHILLICOTHE",
+   "employer": "Massana Construction Company Inc",
+   "inspection": "1513407",
+   "text": "An employee was standing at the end of the trench box laying waterline when dirt engulfed the employee up to his hip. The employee was hospitalized with stomach pain."
+  },
+  {
+   "id": "2020109863",
+   "date": "2020-10-16",
+   "state": "MASSACHUSETTS",
+   "city": "SALISBURY BEACH",
+   "employer": "H.A. Richard &Son, Inc",
+   "inspection": "1498199",
+   "text": "An employee was standing in a trench at a depth of 3 feet when the side of the trench collapsed. The employee sustained a fractured pelvis."
+  },
+  {
+   "id": "2020109683",
+   "date": "2020-10-12",
+   "state": "FLORIDA",
+   "city": "KISSIMMEE",
+   "employer": "Jr. Davis Construction Company, Inc.",
+   "inspection": null,
+   "text": "A crew was digging with a rubber-tired backhoe to raise a valve can. The excavation was approximately 3.5 feet deep. Dirt from one side of the excavation collapsed into the hole and pinned the injured employee's leg against the existing utility in the excavation. The employee was hospitalized for a broken leg."
+  },
+  {
+   "id": "2020098373",
+   "date": "2020-09-02",
+   "state": "NEBRASKA",
+   "city": "CLAY CENTER",
+   "employer": "Eriksen Construction Co., Inc.",
+   "inspection": "1491304",
+   "text": "An employee was working in trench when one side of the trench caved in, pinning the employee under the soil. The employee sustained a broken wrist, dislocated jaw, fractured collarbone, and broken ribs."
+  },
+  {
+   "id": "2020087829",
+   "date": "2020-08-18",
+   "state": "NEW YORK",
+   "city": "LIVONIA",
+   "employer": "Blue Heron Construction",
+   "inspection": null,
+   "text": "An employee was working on a sewer line in a trench, replacing water line saddles when soil materials broke loose from the trench wall and fell on the employee's leg, fracturing it."
+  },
+  {
+   "id": "2020087395",
+   "date": "2020-08-05",
+   "state": "COLORADO",
+   "city": "FLORISSANT",
+   "employer": "Native Sun Materials, Inc.",
+   "inspection": "1486881",
+   "text": "An employee was replacing a water line in a 7-foot deep trench. The trench caved-in and the employee was caught in the dislodged soil. The employee sustained bruises."
+  },
+  {
+   "id": "2020076849",
+   "date": "2020-07-21",
+   "state": "TEXAS",
+   "city": "SAN ANTONIO",
+   "employer": "West Texas Boring, LLC",
+   "inspection": null,
+   "text": "An employee of West Texas Boring was 2.5 feet from the edge of a pit trying to measure the distance of the water line. The ground gave way under his feet and he slid down into the pit. The employee was buried up to his waist in approximately 4 cubic yards of heavy rock and dirt. He sustained fractures to the ribs and a leg."
+  },
+  {
+   "id": "2020066038",
+   "date": "2020-06-29",
+   "state": "FLORIDA",
+   "city": "MEXICO BEACH",
+   "employer": "Southern Blue Construction inc",
+   "inspection": "1481699",
+   "text": "At 1:45 p.m. on June 29, 2020, an employee was installing plumbing at the bottom of an excavation, about 5-7 feet deep, when the side of the excavation collapsed and fell on him. He suffered fractures to the ribs, collarbone, and pelvis and was hospitalized."
+  },
+  {
+   "id": "2020065976",
+   "date": "2020-06-26",
+   "state": "OKLAHOMA",
+   "city": "OKLAHOMA CITY",
+   "employer": "Telco Supply Company",
+   "inspection": "1481191",
+   "text": "As an employee was working in a shallow trench, the ground beneath an excavator collapsed, causing the excavator to fall into the trench and strike the employee. The employee was temporarily pinned between the excavator and a communication box installed in the trench, suffering broken ribs and back vertebrae."
+  },
+  {
+   "id": "2020054182",
+   "date": "2020-05-05",
+   "state": "NEW JERSEY",
+   "city": "LYNDHURST",
+   "employer": "Hillside Cemetary",
+   "inspection": null,
+   "text": "An employee was in a newly dug grave, measuring it, when its walls gave way and the employee was trapped. The employee suffered lower back and chest pain and was hospitalized."
+  },
+  {
+   "id": "2020043935",
+   "date": "2020-04-29",
+   "state": "TEXAS",
+   "city": "FRISCO",
+   "employer": "Wadsworth Golf Construction Company of the Midwest",
+   "inspection": "1473907",
+   "text": "An employee was installing a drainage pipe in a trench when the dirt trench walls collapsed on the employee, who suffered a broken pelvis and hip."
+  },
+  {
+   "id": "2020043940",
+   "date": "2020-04-29",
+   "state": "COLORADO",
+   "city": "PARKER",
+   "employer": "Hudick Excavating, Inc.",
+   "inspection": "1473933",
+   "text": "An employee was laying pipe in a trench when a chunk of dirt/mud rolled into the trench box and onto the employee, who suffered a broken leg."
+  },
+  {
+   "id": "2020010722",
+   "date": "2020-01-22",
+   "state": "FLORIDA",
+   "city": "ZEPHYRHILLS",
+   "employer": "Duke Energy",
+   "inspection": "1459191",
+   "text": "An employee was splicing an electric cable in a trench that was 4 to 5 feet deep, 14 feet long, and 4 to 5 feet wide when the side wall caved in and contacted his right leg, breaking his tibia and fibula. He was hospitalized and had surgery."
+  },
+  {
+   "id": "20191212880",
+   "date": "2019-12-16",
+   "state": "KANSAS",
+   "city": "HUGOTON",
+   "employer": "TEDS Plumbing LLC",
+   "inspection": "1451869",
+   "text": "An employee was digging around the saddle of a sewer tap at a residential job site. The side wall of the ditch collapsed and a chunk of asphalt and dirt pinned the employee against the side of the ditch. He suffered broken ribs and a broken pelvis."
+  },
+  {
+   "id": "20191111409",
+   "date": "2019-11-01",
+   "state": "MASSACHUSETTS",
+   "city": "CHATHAM",
+   "employer": "C. C. CONSTRUCTION, INC.",
+   "inspection": "1447824",
+   "text": "An employee was injured while shoveling soil inside a trench when the side collapsed and struck his right leg. The employee suffered a lower leg fracture."
+  },
+  {
+   "id": "20191111410",
+   "date": "2019-11-01",
+   "state": "NORTH DAKOTA",
+   "city": "WILLISTON",
+   "employer": "Braaten Plumbing, Inc.",
+   "inspection": "1443007",
+   "text": "An employee jumped down into an excavation that was 9 feet deep and then the walls of the excavation caved-in on him. The employee sustained broken ribs and a crushed collarbone and jaw."
+  },
+  {
+   "id": "20191011262",
+   "date": "2019-10-30",
+   "state": "NEBRASKA",
+   "city": "NORFOLK",
+   "employer": "Rutjens Construction, Inc.",
+   "inspection": "1442374",
+   "text": "An employee was working in an excavation, connecting horizontal boring drill attachments. The boring machine kicks out soil while it is operating underground. This soil was being scooped up by an excavator when the excavator's bucket bumped the wall of the excavation, causing a wall of soil to fall onto the employee. The employee sustained a fractured ankle and pelvis."
+  },
+  {
+   "id": "20191010561",
+   "date": "2019-10-09",
+   "state": "ILLINOIS",
+   "city": "PONTIAC",
+   "employer": "Popejoy Plumbing, Heating and Electric, Inc.",
+   "inspection": "1436896",
+   "text": "An employee was entering a trench when the employee was trapped by falling dirt, suffering crushing injuries that required hospitalization."
+  },
+  {
+   "id": "20191010254",
+   "date": "2019-10-01",
+   "state": "ALABAMA",
+   "city": "OPELIKA",
+   "employer": "Ballard Construction Company",
+   "inspection": "1435555",
+   "text": "A trench collapsed, trapping an employee inside. The employee suffered liver damage and three fractured vertebrae."
+  },
+  {
+   "id": "2019043604",
+   "date": "2019-04-08",
+   "state": "NEBRASKA",
+   "city": "STROMSBURG",
+   "employer": "Gary's Plumbing LLC",
+   "inspection": "1391874",
+   "text": "An employee was in a trench for a sewer line. Part of the trench wall collapsed, knocking the employee to his knees and burying him. He suffered bruises and was hospitalized."
+  },
+  {
+   "id": "2019033137",
+   "date": "2019-03-26",
+   "state": "TEXAS",
+   "city": "LITTLEFIELD",
+   "employer": "Probst Group",
+   "inspection": "1394794",
+   "text": "A Probst Group employee was inspecting a leaking line inside a 5-foot trench when the east wall of the trench caved in on him. His legs were compressed and he sustained a fracture to his pelvis, requiring hospitalization."
+  },
+  {
+   "id": "2019032981",
+   "date": "2019-03-21",
+   "state": "NEW YORK",
+   "city": "BROOKLYN",
+   "employer": "Prima Paving Corp.",
+   "inspection": "1388706",
+   "text": "An employee was standing in a 6.5- to 7-foot deep excavation preparing to install a plastic drainage pipe when part of one excavation wall caved in, burying the lower half of the employee's body in dirt. A large chunk of dirt also rolled against his upper body. He was hospitalized with fractures to the pelvis and several vertebrae."
+  },
+  {
+   "id": "2019021834",
+   "date": "2019-02-18",
+   "state": "TEXAS",
+   "city": "RENO",
+   "employer": "JB&L Utility Contractors",
+   "inspection": "1380073",
+   "text": "An employee entered a trench (about 7 feet deep and 7 to 8 feet wide) to install a fitting on a sewer main at the bottom. The trench's one vertical wall collapsed onto the employee, who suffered four broken ribs, a collapsed lung, and a broken shoulder blade."
+  },
+  {
+   "id": "2019011088",
+   "date": "2019-01-30",
+   "state": "FLORIDA",
+   "city": "LAKE BUENA VISTA",
+   "employer": "Brightview Landscape Development, Inc.",
+   "inspection": null,
+   "text": "An employee was working in a trench (3' 10\" deep by 6' wide) when the walls of the trench collapsed onto the employee's right leg, breaking it."
+  },
+  {
+   "id": "20181212595",
+   "date": "2018-12-07",
+   "state": "GEORGIA",
+   "city": "HAHIRA",
+   "employer": "GLENN BURGESS PLUMBING, INC.",
+   "inspection": "1367711",
+   "text": "An employee was working to connect a sewer line (sewer tap) to a residential building. The wall of an 8-ft. ditch collapsed and the employee was pushed back against the other wall causing a fractured rib and fractured vertebrae between the shoulder and neck."
+  },
+  {
+   "id": "20181112209",
+   "date": "2018-11-28",
+   "state": "OHIO",
+   "city": "CINCINNATI",
+   "employer": "Hartman & Smith Construction Co.",
+   "inspection": "1363711",
+   "text": "On November 28, 2018, an employee was standing in a 4 1/2-foot trench when it collapsed. The falling clay/dirt broke the employee's left leg."
+  },
+  {
+   "id": "20181111989",
+   "date": "2018-11-21",
+   "state": "NEBRASKA",
+   "city": "LINCOLN",
+   "employer": "T.H. Construction Company",
+   "inspection": "1361688",
+   "text": "On November 21, 2018, two employees entered a trench to manually locate a fiber optic cable that had been cut. The trench was 9'8\" deep and 5'6\" wide and had no protective systems in place. At approximately 8:30 p.m. the east wall of the trench caved in, trapping both employees. Both employees were hospitalized for nerve damage to their lower extremities."
+  },
+  {
+   "id": "20181011134",
+   "date": "2018-10-29",
+   "state": "MONTANA",
+   "city": "BILLINGS",
+   "employer": "Montana Piering and Concrete Lifting",
+   "inspection": "1356871",
+   "text": "An employee was in a trench clearing away dirt when the trench collapsed on the employee. The employee sustained two broken ribs and a collapsed lung, requiring hospitalization."
+  },
+  {
+   "id": "20181010428",
+   "date": "2018-10-09",
+   "state": "TEXAS",
+   "city": "MANVEL",
+   "employer": "Lucas Construction Company",
+   "inspection": "1352854",
+   "text": "An employee was connecting a pipe to a new manhole inside an excavation when the soil caved in and pinned the employee against the manhole. The employee suffered fractured ribs and shoulder and wrist injuries."
+  },
+  {
+   "id": "2018099727",
+   "date": "2018-09-20",
+   "state": "COLORADO",
+   "city": "DENVER",
+   "employer": "Sewer Solutions LLC",
+   "inspection": "1348033",
+   "text": "An employee was fixing a tap on a sewer line. The trench collapsed, inuring the employee's shoulder, ribs, and back. The employee was hospitalized."
+  },
+  {
+   "id": "2018089031",
+   "date": "2018-08-31",
+   "state": "COLORADO",
+   "city": "VAIL",
+   "employer": "KED Development, Inc.",
+   "inspection": "1344264",
+   "text": "At 4:00 p.m. on August 31, 2018, an employee was installing water lines in a trench when it collapsed, partially burying the employee. The employee suffered a broken pelvis, broken ribs, head trauma, and broken facial bones. Cave-in protection was not installed in the trench."
+  },
+  {
+   "id": "2018077828",
+   "date": "2018-07-06",
+   "state": "TEXAS",
+   "city": "HOUSTON",
+   "employer": "Total Contracting Ltd.",
+   "inspection": "1344061",
+   "text": "On July 6, 2018, an employee was installing pipe in an excavation four feet deep. The walls collapsed and the employee was struck by falling rock and dirt, suffering a compression of the L2 vertebra."
+  },
+  {
+   "id": "2018054567",
+   "date": "2018-05-10",
+   "state": "TEXAS",
+   "city": "HOUSTON",
+   "employer": "W&R Construction Company, LLC",
+   "inspection": "1316775",
+   "text": "A trench collapsed with one employee in the work area."
+  },
+  {
+   "id": "2018032465",
+   "date": "2018-03-13",
+   "state": "ARKANSAS",
+   "city": "JONESBORO",
+   "employer": "E & M Contracting",
+   "inspection": "1302960",
+   "text": "An employee was working inside a trench approximately 3 feet deep. An excavator was working above him when the weight of the excavator caused one of the trench walls to fall, pushing the rebar cage into the employee and striking his abdomen. He was hospitalized with abdominal bleeding."
+  },
+  {
+   "id": "2018032385",
+   "date": "2018-03-09",
+   "state": "MISSISSIPPI",
+   "city": "HATTIESBURG",
+   "employer": "Kappa Development & General Contracting, Inc.",
+   "inspection": "1301459",
+   "text": "On or about March 9, 2018, an employee was cleaning out pipes in a trench when the trench caved in. The employee was hospitalized with a pelvic fracture and two broken ribs."
+  },
+  {
+   "id": "2018021792",
+   "date": "2018-02-21",
+   "state": "GEORGIA",
+   "city": "CUMMING",
+   "employer": "ECS Management, LLC",
+   "inspection": "1296229",
+   "text": "An employee was removing forms inside an excavation around the concrete foundation of a residential home. The excavated vertical wall caved in, trapping the employee. The employee sustained a concussion and was hospitalized. Rain was a contributing factor."
+  },
+  {
+   "id": "2017098660",
+   "date": "2017-09-09",
+   "state": "TEXAS",
+   "city": "AMARILLO",
+   "employer": "William's Ditching",
+   "inspection": "1264305",
+   "text": "Employees were placing a water line for the city when one of the employees stepped outside of the trenching box. The earth collapsed around him, fracturing his lower vertebrae."
+  },
+  {
+   "id": "2017088256",
+   "date": "2017-08-28",
+   "state": "FLORIDA",
+   "city": "ORLANDO",
+   "employer": "MWH Constructors, Inc.",
+   "inspection": null,
+   "text": "An employee was working inside a 10 to 12 feet deep excavation for the installation of a new underground pipe. He was standing inside the trench box (12 feet high x 8 feet long x 20 feet wide) when the excavation soil sheared off and hit him from behind at the calf level. The dirt pushed him forward and fractured his right ankle."
+  },
+  {
+   "id": "2017088062",
+   "date": "2017-08-22",
+   "state": "FLORIDA",
+   "city": "JACKSONVILLE",
+   "employer": "Jax Utilities Management, Inc.",
+   "inspection": "1257749",
+   "text": "An employee was installing new storm drain pipes and storm inlets in a trench 9 feet deep when it caved in, trapping him up to the shoulder area and injuring his back. He was hospitalized."
+  },
+  {
+   "id": "2017076268",
+   "date": "2017-07-07",
+   "state": "WISCONSIN",
+   "city": "WAUTOMA",
+   "employer": "Lake of the Woods LLC",
+   "inspection": "1247539",
+   "text": "Two employees were working in a ditch when the dirt wall collapsed on them. The first employee suffered a broken femur, tibia, pelvis, and T-3 vertebra. The second employee suffered a broken tibia."
+  },
+  {
+   "id": "2017066017",
+   "date": "2017-06-22",
+   "state": "OHIO",
+   "city": "WASHINGTON COURT HOUSE",
+   "employer": "MRC Sales & Service, Incorporated",
+   "inspection": "1247944",
+   "text": "An employee was in a hole leveling gravel when one of the sides of the hole partially caved in and struck the employee, breaking his leg."
+  },
+  {
+   "id": "2017065704",
+   "date": "2017-06-21",
+   "state": "PENNSYLVANIA",
+   "city": "MC DONALD",
+   "employer": "JOSEPH B. FAY COMPANY",
+   "inspection": "1242858",
+   "text": "An employee was inside an excavation that only had one side sloped to grade and the other side was 9 to 10 feet high. Part of the excavation's high wall collapsed and struck the employee. The employee sustained a broken left metatarsal, humerus, and vertebrae."
+  },
+  {
+   "id": "2017065497",
+   "date": "2017-06-15",
+   "state": "IDAHO",
+   "city": "WILDER",
+   "employer": "Doug Gross Farms, Inc.",
+   "inspection": "1241718",
+   "text": "Two employees were in a trench attempting to cap off an underground water line. Part of the side of the trench came loose and pushed one employee against the side of the trench. The other employee was stuck in the mud up to his waist. One of the employees was hospitalized and had surgery for broken ribs and a lacerated small intestine."
+  },
+  {
+   "id": "2017065053",
+   "date": "2017-06-03",
+   "state": "TEXAS",
+   "city": "HOUSTON",
+   "employer": "Discount Renovations, Inc.",
+   "inspection": "1237153",
+   "text": "On 6/3/2017, an employee was working in a trench to erect a retaining wall to insert a large machine. During the work process, the concrete company had to remove the trench walls so that the work crew inside the trench could apply mortar to a pre-set area where the cinder blocks were to be placed. As the concrete crew removed the walls, the side of the trench collapsed and toppled onto the injured employee. He suffered forehead lacerations and bruising and temporarily lost consciousness. He was hospitalized."
+  },
+  {
+   "id": "2017054657",
+   "date": "2017-05-23",
+   "state": "SOUTH DAKOTA",
+   "city": "EMERY",
+   "employer": "First Dakota Enterprise, Inc.",
+   "inspection": "1234840",
+   "text": "An employee had entered an excavation to remove misaligned sewer piping when the trench collapsed on the employee. The employee was bruised and required hospitalization."
+  },
+  {
+   "id": "2017054179",
+   "date": "2017-05-08",
+   "state": "PENNSYLVANIA",
+   "city": "NEW HOPE",
+   "employer": "Shanahan & Luff Construction",
+   "inspection": "1232463",
+   "text": "An employee was working in a 5.5-feet-deep trench when a portion of the trench gave way and struck the employee's shoulder, dislocating it."
+  },
+  {
+   "id": "2017054007",
+   "date": "2017-05-02",
+   "state": "LOUISIANA",
+   "city": "CAMERON",
+   "employer": "Blake D Hines",
+   "inspection": "1232781",
+   "text": "An employee was working in a trench when the dirt wall fell in the trench, pinning the employee between the dirt and a pipe. The employee suffered a fractured pelvis, fractured leg, and puncture wounds."
+  },
+  {
+   "id": "2017053945",
+   "date": "2017-05-01",
+   "state": "TEXAS",
+   "city": "AMARILLO",
+   "employer": "Old Pal Corporation",
+   "inspection": null,
+   "text": "An employee was in a 4-foot-deep elevator pit removing forms from the area when dirt fell from the top, landing on and breaking both of his legs. He was hospitalized."
+  },
+  {
+   "id": "2017043693",
+   "date": "2017-04-25",
+   "state": "ALABAMA",
+   "city": "MADISON",
+   "employer": "Reed Contracting Services, Inc.",
+   "inspection": "1230235",
+   "text": "An employee was standing in an excavated pit approximately 2.5 feet deep and 5 feet wide when the side wall caved in on his leg resulting in a fracture."
+  },
+  {
+   "id": "2017032776",
+   "date": "2017-03-27",
+   "state": "NEBRASKA",
+   "city": "NORFOLK",
+   "employer": "Robert Woehler & Sons Construction",
+   "inspection": "1220744",
+   "text": "On March 28, 2017, at approximately 11:00 a.m., an employee was cutting around an old water main line in preparation to install a new main when the east wall of the trench collapsed. He was buried up to his waist in dirt from the collapse, suffering a possible hip fracture."
+  },
+  {
+   "id": "2017021828",
+   "date": "2017-02-27",
+   "state": "NEW YORK",
+   "city": "COLLEGE POINT",
+   "employer": "Inter Contracting Corp",
+   "inspection": "1214452",
+   "text": "An employee was shoveling dirt around a gas main pipe in a trench approximately 5' x 8' x 5'6\" deep. A section of the trench caved-in breaking the employee's left ankle."
+  },
+  {
+   "id": "2017021758",
+   "date": "2017-02-23",
+   "state": "NEW YORK",
+   "city": "STATEN ISLAND",
+   "employer": "Perfetto Contracting Co. Inc.",
+   "inspection": "1213048",
+   "text": "An employee sustained a fractured right leg when a trench collapsed."
+  },
+  {
+   "id": "2017021205",
+   "date": "2017-02-07",
+   "state": "TEXAS",
+   "city": "GANADO",
+   "employer": "Janssen Lee Services, Inc.",
+   "inspection": null,
+   "text": "An employee was working in a six foot trench and suffered a fractured ankle when the trench caved in."
+  },
+  {
+   "id": "20161010160",
+   "date": "2016-10-28",
+   "state": "SOUTH DAKOTA",
+   "city": "BRANDON",
+   "employer": "Kempf Construction, Inc.",
+   "inspection": "1187597",
+   "text": "While assisting with the sewer line inside the trench box, a section of trench wall fell into the box and pinned the employee against the box wall. The employee was hospitalized with a spinal injury."
+  },
+  {
+   "id": "2016099258",
+   "date": "2016-09-28",
+   "state": "WISCONSIN",
+   "city": "DARLINGTON",
+   "employer": "WS AG CENTER, INC.",
+   "inspection": "1181902",
+   "text": "An employee was digging out a trench when the trench collapsed and broke the employee's femur."
+  },
+  {
+   "id": "2016098953",
+   "date": "2016-09-21",
+   "state": "TEXAS",
+   "city": "IRVING",
+   "employer": "SYB Construction",
+   "inspection": null,
+   "text": "An employee was helping to install an 8-inch water line, working approximately 4-feet, 8-inches deep, when the dirt underneath the concrete of the street gave way and hit the employee on the right-side hip/pelvis."
+  },
+  {
+   "id": "2016098829",
+   "date": "2016-09-18",
+   "state": "COLORADO",
+   "city": "COMMERCE CITY",
+   "employer": "Cheaper Rooter",
+   "inspection": "1179341",
+   "text": "An employee was digging an excavation when the excavation collapsed on the employee. The employee suffered a broken pelvis."
+  },
+  {
+   "id": "2016087773",
+   "date": "2016-08-19",
+   "state": "OKLAHOMA",
+   "city": "BIXBY",
+   "employer": "Barnes Construction Solutions",
+   "inspection": null,
+   "text": "An employee was working in a trench when it collapsed on the employee, breaking the employee's femur."
+  },
+  {
+   "id": "2016065550",
+   "date": "2016-06-22",
+   "state": "MONTANA",
+   "city": "BAKER",
+   "employer": "MP Nexlevel",
+   "inspection": "1158395",
+   "text": "An employee entered a 5-foot trench to fix a broken water line when the trench wall caved in and trapped the employee from the thigh down."
+  },
+  {
+   "id": "2016042848",
+   "date": "2016-04-05",
+   "state": "OHIO",
+   "city": "DELAWARE",
+   "employer": "Jamison Well Drilling & Pump Service",
+   "inspection": "1138373",
+   "text": "Two employees were hospitalized after being buried in dirt when a trench collapsed."
+  },
+  {
+   "id": "2016010865",
+   "date": "2016-01-29",
+   "state": "KANSAS",
+   "city": "TOPEKA",
+   "employer": "Westar Energy, Inc.",
+   "inspection": "1122354",
+   "text": "An employee went into a 15-feet-deep trench to test if the cables were energized when the trench collapsed. The employee was crushed by the dirt and was hospitalized."
+  },
+  {
+   "id": "2016010192",
+   "date": "2016-01-09",
+   "state": "PENNSYLVANIA",
+   "city": "PHILADELPHIA",
+   "employer": "City Plumbing Heating and Drain Services",
+   "inspection": "1116717",
+   "text": "An employee was coring through a sewer while working in a 15-foot deep excavation. The employee's leg got trapped by debris outside of a trench shield, resulting in a lower limb injury."
+  },
+  {
+   "id": "2015085998",
+   "date": "2015-08-21",
+   "state": "ARKANSAS",
+   "city": "LITTLE ROCK",
+   "employer": "BOYLES CONSTRUCTION, INC.",
+   "inspection": "1087084",
+   "text": "An employee was in a ditch (approximately 7 feet deep) unhooking a pipe from a backhoe when the ditch caved in from behind. The employee hit his head against the pipe and suffered a fractured skull, head injuries, a broken jaw, a broken left eye socket, possible blindness in the left eye, damage to teeth, and a swollen ankle. He was hospitalized."
+  },
+  {
+   "id": "2015050192",
+   "date": "2015-05-22",
+   "state": "MASSACHUSETTS",
+   "city": "AMHERST",
+   "employer": "SCHNABEL FOUNDATION COMPANY",
+   "inspection": "1065438",
+   "text": "An employee was clearing the bottom of an underpinning excavation when the ceiling collapsed and he became pinned under a large granite rock from the old foundation they were underpinning. The employee was hospitalized and received surgery to repair broken bones in his back."
+  },
+  {
+   "id": "2015053097",
+   "date": "2015-05-21",
+   "state": "NEW YORK",
+   "city": "BROOKLYN",
+   "employer": "Perfecto PlumbingCo., Inc.",
+   "inspection": null,
+   "text": "An employee was tying off pipes in a partial trench when the trench buried the employee's leg. The employee was hospitalized."
+  },
+  {
+   "id": "2015042166",
+   "date": "2015-04-30",
+   "state": "GEORGIA",
+   "city": "FAYETTEVILLE",
+   "employer": "Brent Scarbrough & Company, Inc",
+   "inspection": null,
+   "text": "An employee was hospitalized after being struck by soil/dirt while working within a sloped trench that was approximately 9-feet deep. The employee injured the right leg."
+  },
+  {
+   "id": "2015030392",
+   "date": "2015-03-23",
+   "state": "COLORADO",
+   "city": "BELLVUE",
+   "employer": "GLH Construction, Inc.",
+   "inspection": "1052693",
+   "text": "Employee broke leg while installing a cap on an irrigation line in a 4-foot trench. The sides of the trench caved in on the employee, fracturing his right leg between the knee and ankle."
+  }
+ ]
+}
