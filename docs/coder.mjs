@@ -11,6 +11,7 @@ const EXAMPLES = {
   "Heat": "A laborer working on asphalt paving in the afternoon became dizzy and collapsed. He was taken to the emergency room and admitted overnight for heat exhaustion.",
 };
 
+const llm = await fetch("./data/sir/llm-baseline.json").then((r) => (r.ok ? r.json() : null)).catch(() => null);
 const [model, cons, evalR, prec] = await Promise.all([
   fetch("./data/sir/model.json").then((r) => r.json()).then(unpack),
   fetch("./data/sir/construction.json").then((r) => r.json()),
@@ -90,6 +91,7 @@ $("eval-sub").textContent = `Trained on ${d.train.toLocaleString()} OIICS 3 repo
 const NAMES = { event: "Event, full code", event2: "Event group (2 digits)", nature2: "Nature group", part2: "Body part group", source2: "Source group" };
 $("eval").innerHTML = `<tr><th>Code</th><th class="n">Classes</th><th class="n">Most common class</th><th class="n">Naive Bayes</th><th class="n">This model</th><th class="n">Coded automatically at the 95% threshold</th><th class="n">Accuracy of those</th></tr>` +
   Object.entries(evalR.tasks).map(([k, t]) => { const m = t.methods, d = t.deployed; return `<tr><td>${NAMES[k]}</td><td class="n">${t.classes}</td><td class="n">${pct(m.majority.accuracy)}</td><td class="n">${pct(m.naive_bayes.accuracy)}</td><td class="n"><b>${pct(d.accuracy_on_test)}</b></td><td class="n">${pct(d.auto_at_95.coverage)}</td><td class="n">${pct(d.auto_at_95.accuracy)}</td></tr>`; }).join("");
+if (llm) $("eval").insertAdjacentHTML("afterend", `<p class="muted">A local 7B language model (${esc(llm.model)}, zero-shot) chose the right event group for ${pct(llm.llm_accuracy)} of ${llm.n} of these reports; this model got ${pct(llm.logreg_accuracy)} of the same ${llm.n}, in milliseconds instead of about ${Math.round(llm.seconds_per_report_llm)} seconds each.</p>`);
 const o = cons.oiics;
 $("versions").innerHTML = `<p class="muted">OSHA moved these reports from OIICS 2.01 to 3.x for events from 2024. ${o.event_codes_in_both} event codes appear in both versions; ${o.reused_with_new_meaning} of them mean something different in each, and ${o.rows_with_reused_codes.toLocaleString()} reports carry one of those codes. Counting a code across 2015 to 2025 without its version mixes unrelated injuries. Examples:</p>
   <table><tr><th>Code</th><th>OIICS 2.01</th><th>OIICS 3.x</th></tr>${o.examples.slice(0, 6).map((e) => `<tr><td>${e.code}</td><td>${esc(e.v2)}</td><td>${esc(e.v3)}</td></tr>`).join("")}</table>

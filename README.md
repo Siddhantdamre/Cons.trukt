@@ -48,6 +48,8 @@ after the switch.
 | + older reports mapped by identical title | 79.1% | 51.9% (95.9%) |
 | + older reports mapped by a crosswalk learned from the model | 78.9% | 57.5% (94.7%) |
 
+**A local LLM does worse.** On 100 of the same test reports, qwen2.5 7B (Ollama, zero-shot, given the 33 group names with examples) chose the right event group 42% of the time. The 2.6 MB browser model got 76% on the same 100. The LLM took about 30 s per report on CPU ([`sir/llm-baseline.mjs`](sir/llm-baseline.mjs), [`llm-baseline.json`](docs/data/sir/llm-baseline.json)). One prompt, one model, 100 reports: a fine-tuned or larger LLM may do better.
+
 **Finding 3: the exception is a rare, well-defined code.** The 3.x training data has only 23
 trench cave-ins, and the 3.x-only model **never** predicted the collapse group on the test
 months (0 of 16). Adding the 97 older cave-in reports, mapped by definition (2.01 651
